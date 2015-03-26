@@ -43,8 +43,47 @@ Reboot
 
 ## Create /etc/init.d/dbora
 
-Copy and paste (as root) the example file dbora.example. 
-Set the hostname variable and Oracle environment variables.
+Copy and pase the example below, but make sure to set the hostname and Oracle variables!
+
+    #! /bin/sh 
+    #
+    # Change the value of ORACLE_HOME to specify the correct Oracle home
+    # directory for your installation.
+    
+    ORACLE_HOME=/home/oracle/app/oracle/product/12.1.0/dbhome_1
+    #
+    # Change the value of ORACLE to the login name of the
+    # oracle owner at your site.
+    #
+    ORACLE=oracle
+    
+    PATH=${PATH}:$ORACLE_HOME/bin
+    HOST="oracle"
+    PLATFORM=`uname`
+    export ORACLE_HOME PATH
+    #
+    if [ ! "$2" = "ORA_DB" ] ; then
+          runuser $ORACLE  $0 $1 ORA_DB
+          if [ "$PLATFORM" = "Linux" ] ; then
+             touch /var/lock/subsys/dbora
+          fi
+          exit
+       fi
+    #
+    case $1 in
+    'start')
+            $ORACLE_HOME/bin/dbstart $ORACLE_HOME &
+            ;;
+    'stop')
+            $ORACLE_HOME/bin/dbshut $ORACLE_HOME &
+            ;;
+    *)
+            echo "usage: $0 {start|stop}"
+            exit
+            ;;
+    esac
+    #
+    exit
 
 Then, make it executable:
     
