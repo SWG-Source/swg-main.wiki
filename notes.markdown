@@ -23,10 +23,10 @@
     Hydrolase- /object spawn object/tangible/loot/beast/enzyme_3.iff 
     Pet Likes/dislikes showHappiness 
 
-# Battle of Resteuss
+# Resteuss
 
-*Edit dsrc\sku.0\sys.shared\compiled\game\datatables\command\command_table.tab and make sure completeResteussStageOne is in there
-*Find all the objects in the Imperial and Rebel base with ph1 attached to them, and run completeResteussStageOne on each (4830 80 5829 and 5900 81 5638 for the bases)
+* Edit dsrc\sku.0\sys.shared\compiled\game\datatables\command\command_table.tab and make sure completeResteussStageOne is in there
+* Find all the objects in the Imperial and Rebel base with ph1 attached to them, and run completeResteussStageOne on each (4830 80 5829 and 5900 81 5638 for the bases)
 * Go to the center of Resteuss and find the ph1 marker, and execute startResteussStageTwo
 * After Resteuss is fully spawned, create an object 400m away from /waypoint 5192.928223 77.937180 6074.740234 and use any random item to attach a script.
 
