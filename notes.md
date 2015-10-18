@@ -1,9 +1,39 @@
-# Testing
+# QATool
 
-    /setgodmode 50 
-    /getPlayerId <player first name only> 
-    /script attach test.qatool <id>
+## Become a GM:
 
+    /setgodmode 50
+
+## Get your network ID:
+
+    /getPlayerId
+    
+## Attach QATool:
+
+    /script attach test.qatool <your network id>
+    
+## To see what QAtool can do:
+
+    /qatool
+    
+# Spawn NPCs In Eisley Cantina
+
+Ideally, you should do this before persisting the planet.
+
+    /script attach theme_park.tatooine.mos_eisley.masterspawner 1082874
+    
+# Planetary Persistence
+
+Set your localOptions.cfg to only have 1 persister thread and loadWholePlanets=1. Teleport to the planet you want to persist, attach the QATool, and as god, run
+
+    /qatool persistplanet <planetname>
+
+Once you have persisted all planets, shutdown the server and optionally remove the data/sku.0/sys.server/compiled/game/datatables/<planetname/*_ws.iff but only the ws files. You can then restart the server, optionally turning loadWholePlanet off to make it load faster and use less memory.
+
+# Server Shutdown
+
+    /server shutdown 1 1 1 1
+    
 # Resteuss
 
 * Find all the objects in the Imperial and Rebel base with ph1 attached to them, and run completeResteussStageOne on each (4830 80 5829 and 5900 81 5638 for the bases)
