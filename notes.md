@@ -36,10 +36,12 @@ Once you have persisted all planets, shutdown the server and optionally remove t
     
 # Resteuss
 
+(TODO: There should be a better way/proper object to use for this...)
+
 * Find all the objects in the Imperial and Rebel base with ph1 attached to them, and run completeResteussStageOne on each (4830 80 5829 and 5900 81 5638 for the bases)
 * Go to the center of Resteuss and find the ph1 marker, and execute startResteussStageTwo
 * After Resteuss is fully spawned, create an object 400m away from /waypoint 5192.928223 77.937180 6074.740234 and use any random item to attach a script.
-
+    
     /script attach theme_park.restuss_event.pvp_region
 
 * Make sure to also use the GM command /hide "objectID" 1to make the object non visible to player eg   /object hide 8762345533 1
