@@ -22,11 +22,11 @@ Make sure that the end of line character is there with separators ( |$| )
 Areaspawner
 ===
 
-Areaspawners can be used outside/inside buildings in the buildout Files to directly load NPCS from the creatures.tab File, for an outside spawn you need to an object  
+Areaspawners can be used outside/inside buildings in the buildout Files to directly load NPCS from the creatures.tab File, for an outside spawn you need to add an object  
 ```
 -objectid	0	object/tangible/ground_spawning/area_spawner.iff px	py	pz	qw	qx	qy	qz systems.spawning.spawner_area	fltMaxSpawnTime|2|1.000000|fltMinSpawnTime|2|0.000000|fltRadius|2|0.000000|intDefaultBehavior|0|1|intGoodLocationSpawner|0|0|intSpawnCount|0|1|intSpawnSystem|0|1|registerWithController|0|1|strName|4|area_spawnerName|strSpawnerType|4|area|strSpawns|4|creatureName|$|
 ```
-to your .tab File. The Coordinates seem to be relative to Tile you are in. Or with Inside Spawns, relative to the Parentcells. 
+to your .tab File. The Coordinates seem to be relative to the Tile you are working in. Or with Inside Spawns, relative to the Parentcells/Building.
 
 The Areaspawner name is pure cosmetic, the NPCs that can be spawned can be found directly in the creatures.tab Table. 
 
