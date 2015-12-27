@@ -123,10 +123,6 @@ To see what QAtool can do:
 # Server Shutdown
 
     /server shutdown 1 1 1 1
-    
-# Spawn NPCs In Eisley Cantina
-
-    /script attach theme_park.tatooine.mos_eisley.masterspawner 1082874
 
 # Testing
 
