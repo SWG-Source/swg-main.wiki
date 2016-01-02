@@ -40,3 +40,4 @@ https://15254b2dcaab7f5478ab-24461f391e20b7336331d5789078af53.ssl.cf1.rackcdn.co
 In addition, where possible, consult the client TRE patch files to see if an item has been added client side.  If so, grab the coordinates of said item from the TRE's and duplicate on the server to maintain consistency in locating items within game.  You can count that the client's location was the intended location of said item.
 
 [Planetary_Grid_System.pdf](/uploads/5b2bac6beaaa69c64a874ce44d421a2a/Planetary_Grid_System.pdf)
+[Planetary_Grid_System.pdf](/uploads/6046b9f4652c03ef2654dffdfcc3a21f/Planetary_Grid_System.pdf)
