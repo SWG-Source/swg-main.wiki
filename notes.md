@@ -159,6 +159,13 @@ To see what QAtool can do:
 
      Set objvar = /objvar set 
 
+# Server Wide Spawn Limit
+
+Since SWG was designed to run on a large cluster of old weak hardware, it has a low serverwide spawn limit of 1200. When running on a single piece of powerful hardware, whether running all zones or not, you will likely want to bump this limit up to something more playable, but something that your hardware can handle.
+
+    [ServerGame]
+    serverSpawnLimit=30000
+
 # User.cfg
 
     [ClientUserInterface] 
