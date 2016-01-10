@@ -161,10 +161,24 @@ To see what QAtool can do:
 
 # Server Wide Spawn Limit
 
-Since SWG was designed to run on a large cluster of old weak hardware, it has a low serverwide spawn limit of 1200. When running on a single piece of powerful hardware, whether running all zones or not, you will likely want to bump this limit up to something more playable, but something that your hardware can handle.
+Since SWG was designed to run on a large cluster of old weak hardware, it has a low serverwide spawn limit of 1200. When running on a single piece of powerful hardware, whether running all zones or not, you will likely want to bump this limit up to something more playable, but something that your hardware can handle. You may specify the limit server wide, or for specific planets and cities, or even specific servers.
 
-    [ServerGame]
-    serverSpawnLimit=30000
+    [GameServer]
+    #spawn limit override
+    serverSpawnLimit=65535
+    #note - serverSpawnLimit configs must remain in commonLiveOptions per dev
+    #serverSpawnLimit_dathomir.1=1200
+    #serverSpawnLimit_dathomir.2=1200
+    #serverSpawnLimit_endor.1=1200
+    #serverSpawnLimit_endor.2=1200
+    #serverSpawnLimit_lok=1200
+    #serverSpawnLimit_rori=1200
+    #serverSpawnLimit_talus=1200
+    #serverSpawnLimit_yavin4=1200
+    #spawn limit override for GCW invasion cities
+    #serverSpawnLimit_tatooine.4=1200
+    #serverSpawnLimit_naboo.6=1200
+    #serverSpawnLimit_talus.4=1200
 
 # User.cfg
 
