@@ -3,7 +3,7 @@ Adding NPCs
 
 Useful Sources of Information
 ==
-* [Let's Play SWG - 86+ Playthroughs](https://www.youtube.com/user/SuperVaderMan/search?query=star+wars+galaxies)
+* [Let's Play SWG - 87 Playthroughs](https://www.youtube.com/playlist?list=PL485CDF01E8993C3A)
 
 Creature Definitions
 ==
