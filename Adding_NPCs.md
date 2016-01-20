@@ -1,6 +1,10 @@
 Adding NPCs
 =
 
+Useful Sources of Information
+==
+* [Let's Play SWG - 79+ Playthroughs](https://www.youtube.com/user/SuperVaderMan/search?query=star+wars+galaxies)
+
 Creature Definitions
 ==
 Creatures are defined and identified by their names in datatables/mob/creatures.tab, with their associated scripts, conversations, and mobile templates, amongst other parameters listed in their row. Adding a creature that is missing entirely starts here, if the mobiletemplate and conversation scripts are already in existence, otherwise you have to create those first.
