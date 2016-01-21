@@ -36,7 +36,7 @@ Areaspawners can be used outside/inside buildings in the buildout Files to direc
 ```
 -objectid	0	object/tangible/ground_spawning/area_spawner.iff px	py	pz	qw	qx	qy	qz systems.spawning.spawner_area	fltMaxSpawnTime|2|1.000000|fltMinSpawnTime|2|0.000000|fltRadius|2|0.000000|intDefaultBehavior|0|1|intGoodLocationSpawner|0|0|intSpawnCount|0|1|intSpawnSystem|0|1|registerWithController|0|1|strName|4|area_spawnerName|strSpawnerType|4|area|strSpawns|4|creatureName|$|
 ```
-to your .tab File. The Coordinates seem to be relative to the Tile you are working in. Or with Inside Spawns, relative to the Parentcells/Building.
+to your .tab File. The Coordinates are relative to the Tile you are working in. Or with Inside Spawns, relative to the Parent cells's Building (see datatable coordinates explained in this wiki).
 
 The Areaspawner name is pure cosmetic, the NPCs that can be spawned can be found directly in the creatures.tab Table. 
 
@@ -55,6 +55,16 @@ Full Examples:
 -1899966201	0	object/tangible/ground_spawning/area_spawner.iff	0	865.623	80	1842.21	0.283795	0	0.921845	0	systems.spawning.spawner_area	fltMaxSpawnTime|2|7.000000|fltMinSpawnTime|2|0.000000|fltRadius|2|0.000000|intDefaultBehavior|0|1|intGoodLocationSpawner|0|0|intSpawnCount|0|1|intSpawnSystem|0|1|registerWithController|0|1|strName|4|luke_skywalker|strSpawnerType|4|area|strSpawns|4|luke_skywalker|$|
 -1899966202	0	object/tangible/ground_spawning/area_spawner.iff	0	865.623	80	1845.21	0.283795	0	0.921845	0	systems.spawning.spawner_area	fltMaxSpawnTime|2|8.000000|fltMinSpawnTime|2|0.000000|fltRadius|2|0.000000|intDefaultBehavior|0|1|intGoodLocationSpawner|0|0|intSpawnCount|0|1|intSpawnSystem|0|1|registerWithController|0|1|strName|4|rtp_leia_organa_summoned|strSpawnerType|4|area|strSpawns|4|rtp_leia_organa_summoned|$|
 ```
+Special NPC Spawners
+===
+Some NPC's have spawners dedicated to spawning only that NPC.  These spawners handle many things auto-magically saving the developer time in creating the spawn (or perhaps wasting it requiring the extra files depending on your perspective).
+
+Such spawns can be placed in the buildout files to spawn named or special NPC's.  The way to call a spawner is much like the areaspawner above, but the extra object vars are NOT needed.  Below is an example of the lady valarian spawner shown above using Lady Valarian's NPC spawner script:
+```
+-<objid>	0	object/tangible/npc/lady_valarian_spawner.iff	0	865.623	80	1845.21	0	0	0	npc.static_quest.quest_convo	$|
+```
+Some obj vars may be needed for this method such as "spawns", "quest_table" and "quest_script", but this may also all be handled in the spawner script itself.
+
 Space.content_tools.npc_spawner Script
 ===
 Adding NPCs/Items with the space.content_tools.npc_spawner scripts begins in the following way, first look into the
