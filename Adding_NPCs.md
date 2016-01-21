@@ -61,7 +61,7 @@ Some NPC's have spawners dedicated to spawning only that NPC.  These spawners ha
 
 Such spawns can be placed in the buildout files to spawn named or special NPC's.  The way to call a spawner is much like the areaspawner above, but the extra object vars are NOT needed.  Below is an example of the lady valarian spawner shown above using Lady Valarian's NPC spawner script:
 ```
--<objid>	0	object/tangible/npc/lady_valarian_spawner.iff	0	865.623	80	1845.21	0	0	0	npc.static_quest.quest_convo	$|
+-<objid>	0	object/tangible/npc/lady_valarian_spawner.iff	0	865.623	80	1845.21	0.283795	0	0.921845	0	npc.static_quest.quest_convo	$|
 ```
 Some obj vars may be needed for this method such as "spawns", "quest_table" and "quest_script", but this may also all be handled in the spawner script itself.
 
