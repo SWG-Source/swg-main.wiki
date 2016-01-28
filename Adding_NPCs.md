@@ -89,10 +89,10 @@ Just change the child OID of the ground_npc_spawner to 0
 3795724    0    object/tangible/space/content_infrastructure/ground_npc_spawner.iff
 ```
 Interior Spawner Script
-
+===
 The interior spawner script allows you to spawn NPC's in a structure (or cell), but not until the player enters that cell.  This allows delayed (only when necessary) spawning of cave NPC's and lessens the load on the server to spawn the creatures.  The spawnegg spawns creatures immediately that are in the root location of the datatables/spawning/poi_spawner directory.  Please note, subfolders in this location are NOT of the same layout or type as the files in the root location and because of this you cannot mix file formats between the various spawners.
 
-To use the interior spawner script, you must add the compiled template of the interior_spawnegg to your datatable in the following manner:
+To use the interior spawner script, you must add the compiled template of the interior_spawnegg to your datatable in the following manner with the Object ID of the creature you wish to spawn found in the datatables reference above:
 ```
 3273733   0    object/tangible/poi/spawnegg/interior_spawnegg.iff
 ```
@@ -100,7 +100,7 @@ Be sure to add positional (x,y,z) and rotational (qw,qx,qy,qz) data to the spawn
 
 **NEW**
 Exterior Spawner Script
-
+===
 The exterior_spawner script behaves much the same way as the interior_spawner script, but the spawner spawns NPC's/Creatures immediately and allows you to spawn creatures in the world.  The benefit to this method is that it allows reading of the same files the interior_spawner script reads (the layout is the same).  To create an Exterior Spawn, get the Object ID of the creature/NPC you wish to spawn and add the spawnegg template.  The template contains a reference to the spawner script:
 ```
 3273733   0    object/tangible/poi/spawnegg/exterior_spawnegg.iff
