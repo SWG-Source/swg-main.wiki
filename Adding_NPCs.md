@@ -51,19 +51,21 @@ All three spawned the same NPC.
 Full Examples: 
 ```
 -1899966199	0	object/tangible/ground_spawning/area_spawner.iff	0	865.623	80	1833.21	0.283795	0	0.921845	0	systems.spawning.spawner_area	fltMaxSpawnTime|2|5.000000|fltMinSpawnTime|2|0.000000|fltRadius|2|0.000000|intDefaultBehavior|0|1|intGoodLocationSpawner|0|0|intSpawnCount|0|1|intSpawnSystem|0|1|registerWithController|0|1|strName|4|clone_relics_darth_vader|strSpawnerType|4|area|strSpawns|4|clone_relics_darth_vader|$|
--1899966200	0	object/tangible/ground_spawning/area_spawner.iff	0	865.623	80	1836.21	0.283795	0	0.921845	0	systems.spawning.spawner_area	fltMaxSpawnTime|2|6.000000|fltMinSpawnTime|2|0.000000|fltRadius|2|0.000000|intDefaultBehavior|0|1|intGoodLocationSpawner|0|0|intSpawnCount|0|1|intSpawnSystem|0|1|registerWithController|0|1|strName|4|clone_relics_han_solo|strSpawnerType|4|area|strSpawns|4|clone_relics_han_solo|$|
--1899966201	0	object/tangible/ground_spawning/area_spawner.iff	0	865.623	80	1842.21	0.283795	0	0.921845	0	systems.spawning.spawner_area	fltMaxSpawnTime|2|7.000000|fltMinSpawnTime|2|0.000000|fltRadius|2|0.000000|intDefaultBehavior|0|1|intGoodLocationSpawner|0|0|intSpawnCount|0|1|intSpawnSystem|0|1|registerWithController|0|1|strName|4|luke_skywalker|strSpawnerType|4|area|strSpawns|4|luke_skywalker|$|
+-1899966200	0	object/tangible/ground_spawning/area_spawner.iff	0	865.623	80	1836.21	0.283795	0	0.921845	0	systems.spawning.spawner_area	fltRespawnTime|2|30.000000|fltRadius|2|0.000000|intDefaultBehavior|0|1|intGoodLocationSpawner|0|0|intSpawnCount|0|1|intSpawnSystem|0|1|registerWithController|0|1|strName|4|clone_relics_han_solo|strSpawnerType|4|area|strSpawns|4|clone_relics_han_solo|$|
+-1899966201	0	object/tangible/ground_spawning/area_spawner.iff	0	865.623	80	1842.21	0.283795	0	0.921845	0	systems.spawning.spawner_area	fltRespawnTime|2|45.000000|fltRadius|2|0.000000|intDefaultBehavior|0|1|intGoodLocationSpawner|0|0|intSpawnCount|0|1|intSpawnSystem|0|1|registerWithController|0|1|strName|4|luke_skywalker|strSpawnerType|4|area|strSpawns|4|luke_skywalker|$|
 -1899966202	0	object/tangible/ground_spawning/area_spawner.iff	0	865.623	80	1845.21	0.283795	0	0.921845	0	systems.spawning.spawner_area	fltMaxSpawnTime|2|8.000000|fltMinSpawnTime|2|0.000000|fltRadius|2|0.000000|intDefaultBehavior|0|1|intGoodLocationSpawner|0|0|intSpawnCount|0|1|intSpawnSystem|0|1|registerWithController|0|1|strName|4|rtp_leia_organa_summoned|strSpawnerType|4|area|strSpawns|4|rtp_leia_organa_summoned|$|
 ```
-Special NPC Spawners
-===
-Some NPC's have spawners dedicated to spawning only that NPC.  These spawners handle many things auto-magically saving the developer time in creating the spawn (or perhaps wasting it requiring the extra files depending on your perspective).
 
-Such spawns can be placed in the buildout files to spawn named or special NPC's.  The way to call a spawner is much like the areaspawner above, but the extra object vars are NOT needed.  Below is an example of the lady valarian spawner shown above using Lady Valarian's NPC spawner script:
+NOTE:  Either fltRespawnTime (how long it takes to spawn and to respawn when initialized or when an NPC dies) or fltMinSpawnTime and fltMaxSpawnTime can be specified to indicate how long between spawns.  If fltMinSpawnTime and fltMaxSpawnTime are specified, the spawner gets a random value between the two numbers and sets that as the fltRespawnTime object var.
+
+Spawning NPC's or Objects Directly
+===
+NPC's, Creatures and Objects may be spawned directly if you know the template file for that particular NPC, creature or object.  This spawning method handles many things auto-magically saving the developer time in creating the spawn, but other aspects such as respawn time or behavior are not added, but may exist in the template file itself (.tpf is the uncompiled version).  You may add specific obj vars to an object (such as NPC behavior), but the NPC is not respawned if destroyed.
+
+Such spawns can be placed in the buildout files to spawn named or special NPC's.  The way to call a spawner is much like the areaspawner above, but the extra object vars are NOT needed as they most likely exist in the template (tpf) file.  Below is an example of the lady valarian spawner shown above using Lady Valarian's Conversation script (npc.static_quest.quest_convo):
 ```
 -<objid>	0	object/tangible/npc/lady_valarian_spawner.iff	0	865.623	80	1845.21	0.283795	0	0.921845	0	npc.static_quest.quest_convo	$|
 ```
-Some obj vars may be needed for this method such as "spawns", "quest_table" and "quest_script", but this may also all be handled in the spawner script itself.
 
 Space.content_tools.npc_spawner Script
 ===
@@ -86,6 +88,24 @@ Just change the child OID of the ground_npc_spawner to 0
 ```
 3795724    0    object/tangible/space/content_infrastructure/ground_npc_spawner.iff
 ```
+Interior Spawner Script
+
+The interior spawner script allows you to spawn NPC's in a structure (or cell), but not until the player enters that cell.  This allows delayed (only when necessary) spawning of cave NPC's and lessens the load on the server to spawn the creatures.  The spawnegg spawns creatures immediately that are in the root location of the datatables/spawning/poi_spawner directory.  Please note, subfolders in this location are NOT of the same layout or type as the files in the root location and because of this you cannot mix file formats between the various spawners.
+
+To use the interior spawner script, you must add the compiled template of the interior_spawnegg to your datatable in the following manner:
+```
+3273733   0    object/tangible/poi/spawnegg/interior_spawnegg.iff
+```
+Be sure to add positional (x,y,z) and rotational (qw,qx,qy,qz) data to the spawn egg as well.
+
+**NEW**
+Exterior Spawner Script
+
+The exterior_spawner script behaves much the same way as the interior_spawner script, but the spawner spawns NPC's/Creatures immediately and allows you to spawn creatures in the world.  The benefit to this method is that it allows reading of the same files the interior_spawner script reads (the layout is the same).  To create an Exterior Spawn, get the Object ID of the creature/NPC you wish to spawn and add the spawnegg template.  The template contains a reference to the spawner script:
+```
+3273733   0    object/tangible/poi/spawnegg/exterior_spawnegg.iff
+```
+Be sure to add coordinate and quaternion data for the script.  No obj vars are needed.
 Dynamic World Spawns
 ==
 TODO
