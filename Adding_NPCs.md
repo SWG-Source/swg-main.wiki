@@ -98,8 +98,7 @@ To use the interior spawner script, you must add the compiled template of the in
 ```
 Be sure to add positional (x,y,z) and rotational (qw,qx,qy,qz) data to the spawn egg as well.
 
-**NEW**
-Exterior Spawner Script
+**NEW**Exterior Spawner Script
 ===
 The exterior_spawner script behaves much the same way as the interior_spawner script, but the spawner spawns NPC's/Creatures immediately and allows you to spawn creatures in the world.  The benefit to this method is that it allows reading of the same files the interior_spawner script reads (the layout is the same).  To create an Exterior Spawn, get the Object ID of the creature/NPC you wish to spawn and add the spawnegg template.  The template contains a reference to the spawner script:
 ```
