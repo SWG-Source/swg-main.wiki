@@ -157,7 +157,7 @@ To see what QAtool can do:
 
 # Misc
 
-     Set objvar = /objvar set 
+Set objvar = /objvar set 
 
 # Server Wide Spawn Limit
 
@@ -187,3 +187,45 @@ Since SWG was designed to run on a large cluster of old weak hardware, it has a 
     debugClipboardExamine=1 
     allowTargetAnything=1 
     drawNetworkIds=1
+
+# /qatool
+```
+Format: /qatool <command>
+buff -- provides a list of in game buffs that can be applied to the tester (also /qatool buff <buffString>)
+collectionclickbypass -- Sets scriptvar to allow 1 second clicks on collection items
+damage <mobTarget or playerTarget> - Allows the tester to damage the health of a target without entering combat with the mobile or player.
+fish [n] -- Succesfully catches a fish. Optional parameter [n] = 1-100. Location is the current planet but does not test for valid fishing location.
+frog -- Allows the tester to spawn character builder terminals directly into the tester inventory.
+npcFinder (or findNPC) - Allows the tester to look for specific mobs within the server boundaries of their current position.
+qa_cube -- Allows testers to obtain components needed to create items using the Chu-Gon Dar Cube.
+qabadge -- Assigns and revokes badges
+qacybernetic -- Allows testers to install/uninstall/repair cybernetics without the need to find the correct NPC.
+qadatapad - Allows the tester to manipulate datapad data
+qadna -- Creates valid DNA samples for testers.
+qafaction -- Faction manipulation functions 
+qainv -- Inventory manipulation functions
+qaitem - Allows the tester to attain armor and weapons. Also known as the Master Item Tool.
+qange -- Allows the tester to receive a respec token.
+qaprofession -- Tester can use this tool to research stats, roadmap and other data. A report can be created based off of the tool data.
+qaquest -- QA version of a quest tool. Should provide tester with a list of current quests that are yet to be completed. Allows tester to complete ground and space quests.
+qaresource -- Allows the tester to spawn different types of resources 
+qarewardresource -- Allows testers to quickly access the Resource Reward Deed interface. From there, testers can spawn resources needed for crafting.
+qascript - Allows the tester to attach or detach common QA scripts without memorizing the script string
+qatcg or tcg - Brings up a menu of options for the SWG Trading Card Game
+qaweapon -- Allows testers to spawn weapons that have a set damage amount instead of a damage range. This is useful in testing various special abilities and armor mitigation.
+qawearables -- spawns clothing into your inventory
+qaxp - Experience tool. Allows tester to attain expereince based on current profession.
+spacetool -- Allows the tester to use tools specific to Space. Also known as the JTL Tool.
+vetreward -- Allows tester to spawn veteran rewards rapidly.
+weather -- Allows testers to change weather locally, on their client to test effects of the environment when weather is used.
+* (command driven tool) aifreeze <mobTarget> - Allows the tester to stop a mobile so it doesn't move even if damaged by combat. The mobile will not attempt to fight back.
+* (command driven tool) aistop <mobTarget> - Allows the tester to stop a mobile so it doesn't walk around or wander off. Once attacked, the mobile will defend itself.
+* (command driven tool) clearHeroicTimer -- Removes all heroic lockout timers from the character
+* (command driven tool) eggspawn - Forces a Yellow Spawner Egg (crown) to spawn its mobile(s) immediately. Mobile selected is random.
+* (command driven tool) entertaineritems - Spawns all entertainer instraments into tester inventory.
+* (command driven tool) enzyme -- Creates an Enzyme with preset values the mutagen score and the purity score (for example /qatool enzyme 10 15).
+* (command driven tool) glow - Issues the test character a blue glowie ability Icon regardless of profession. Allows for testing Blue Glow character model.
+* (command driven tool) gmr - Restores health on test character (self only).
+* (command driven tool) groundmoblevel <level number> -- Allows the tester to search the creature table by creature level
+* (command driven tool) groundmobplanet <null | planet> -- Allows the tester to search the creature table by p
+```
