@@ -7,3 +7,4 @@
 * [Server Data Files](data)
 * [Oracle Linux and DB Setup](oracle)
 * [Planetary Map Grid System](planetary-map-grid-system)
+* [Endgame Solo Test Setup](Endgame-Testing-Setup)
