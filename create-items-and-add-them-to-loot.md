@@ -5,7 +5,9 @@ Creating a new Item begins in this file:
 datatables/item/master_item/master_item.tab
 ```
 This File has the following format and possible variables:
+```
 name	template_name	type	unique	required_level	required_skill	creation_objvars	charges	tier	value	scripts	version	can_reverse_engineer	string_name	string_detail	comments
+```
 We start with a simple example, this will add a belt, using a template of a generic one. 
 ```
 item_belt_special_01	object/tangible/wearables/belt/belt_faux_mabari_generic.iff									2	200	"item.buff_worn_item"		1	Belt of the Junior Painter 	
