@@ -26,6 +26,7 @@ These are the basic step to create a new Item.
 
 # Adding Items to Loot-Tables
 
+## Heroic Loot Tables
 Now we may want to add our item to something to actually loot it!
 As our loot item is pretty special we wanna add it to something special!
 
@@ -93,6 +94,28 @@ item_belt_special_01
 item_belt_special_01
 ```
 
+## Krayt Dragon Loot Tables
+Lets say we wanna add our belt to the Krayt Dragons because pearls get boring over time. 
+The actual Items for these are stored again in loot_types and loot_items files. 
+The actualy loot_items File for Krayt Dragons is 
+```
+datatables/loot/loot_items/cash_loot/creature_cash_krayt.tab
+```
+This File is alot easier to understand then the Heroic Loot Tables we looked at first, here we can just add our belt at the bottom of the File and are done with it.
+```
+strItemType
+s
+item_junk_imitation_pearl_01_01
+item_junk_imitation_pearl_01_01
+item_junk_imitation_pearl_01_01
+item_junk_imitation_pearl_01_01
+item_junk_imitation_pearl_01_02
+item_junk_imitation_pearl_01_02
+item_belt_special_01
+item_belt_special_01
+item_belt_special_01
+item_belt_special_01
+```
 
 # Creating new NPCs
 
