@@ -229,4 +229,94 @@ weather -- Allows testers to change weather locally, on their client to test eff
 * (command driven tool) groundmoblevel <level number> -- Allows the tester to search the creature table by creature level
 * (command driven tool) groundmobplanet <null | planet> -- Allows the tester to search the creature table by p
 ```
+# /server Commands
+```
+	kill                 1  <1: local 2: planet 3: cluster  Shutdown the server planet or cluster immediately.
+	shutdown                 3  <secs to wait> <secs max> <system message to broadcast>  Shutdown the cluster gracefully.  System message will be broadcast to players each minute until <secs to wait> has passed then all players will be disconnected and the database will perform a final save and shutdown.  If <secs max> time passes cluster will shutdown without waiting any more.
+	abortShutdown            0    abortShutdown
+	error                    1  <error message>                   Display an error message.
+	getPlanetId              0  [planet]                          Get the current obj_id of the planet for this server (or for the specified planet).
+	memUsage                 0                                    Query memory usage statistics.
+	memoryReport             0                                    Dump memory manager (call MemoryManager::report()).
+	dumpMemToFile            2  <fileName> <leaksOnly>            Dump memory report to file on server can be called to dump all allocations or only known leaks.
+	clock                    0                                    Query clock statistics.
+	releaseAuth              1  <oid>                             Release Authority for object with oid.
+	showObjectSpheres        0                                    dump the server object sphere tree
+	showTriggerSpheres       0                                    dump the server trigger sphere tree
+	snapAllObjectsToTerrain  0                                    Snap all objects to the terrain
+	getSceneId               0                                    Get the name of the scene we are running in
+	setGodMode               1  <1 or 0>                          Set the client as god or not.
+	reloadCommandTable       0                                    Reload the command table.
+	reloadAdminTable         0                                    Reload the admin permissions table.
+	reloadTable              1  <tableName>                       Reload a given datatable.
+	dataTableGetString       3  <table> <col> <row>               GetString from table.
+	reloadTerrain            0                                    Reload the terrain
+	listRegions              0  [planet]                          Lists the regions for a planet
+	messageCount             0                                    Enumerate messages by name and count
+	setPublic                1 0 | 1 Set the cluster public or non-public. The cluster is closed (private) if the first parameter is 0
+	profiler                 1 <up|down|toggle|expand|collapse|enable|disable|enableOutput|disableOutput|showAll|showNormal|displayMinimum <percent>> <processId or 0 for all> modify profiler state
+	setFrameRateLimit        1 <float>                            Set the maximum framerate the server will run at
+	setDebugFlag             3 <section> <name> <0 | 1>           Toggle a debugFlag on the server
+	validateWorld            0                                    Run a sanity check on the world
+	setUniverseProcess       1 <int>                              Change universe authority to that process id                 
+	getRegionsAt             2 <x> <z>                            List the regions at the given point
+	enableNewJedi            1 <true | false>                     Enable/disable tracking of players to see if they can become Jedi
+	setMessageToTimeLimit    1 <time limit in ms>                 Sets the time limit we will process messageTos in a frame. <= 0 means process all messages
+	setMessageToBacklogThreshold 1 <time limit in ms>             Sets the time limit to print backlogged messages <= 0 means never print messages
+	startSave                0                                    Begin saving data to the database if a save is not already in progress
+	enablePlayerSanityChecker1 <true | false>                     Enable/disable checking players for authority problems (cluster-wide)
+	getNameList              0                                    Print the list of all player names on this cluster.
+	getCharacterInfo         1 <oid | name>                       Get info for the specified character even if the character is not currently online (can specify either the character's oid or name)
+	reloadForms              0                                    Reload the server's GodClient Form data
+	setAiCombatPulseQueueNumber 1<number>                         Set the number of AI pulses per frame
+	setAiCombatPulseQueueMaxWaitTimeMs 1<number>                  Set the max time that an AI has to wait for an AI pulse
+	reloadQuests             0                                    Reload SERVER quest data
+	saveBuildoutArea         6 <server_table> <client_table> <x1> <z1> <x2> <z2> Save out an area for buildout datatables
+	clientSaveBuildoutArea   6 <scene> <area_name> <x1> <z1> <x2> <z2> Create area buildout datatables and send to requesting client (for use by god client)
+	destroyPersistedBuildoutAreaDuplicates 0                      Destroy persisted objects which are duplicates of loaded buildout area objects
+	editBuildoutArea         1 <area_name>                        Make all objects for a buildout area not be client cached (for use by god client)
+	setQuestDebugging        1 <1 or 0>                           Set the quest system to output debug info or not
+	restartServer            1 <server process id> | <planet> <server number> | <planet> <x> <z> Restart a game server specified by server id planet and number or by geographic location.
+	restartPlanet            1 <planet>                           Restart the planet server and all game servers for the specified planet.
+	dumpCreatures            1 <filename>                         Get a list of all creatures on the current game server (with tab delimited info about each creature).
+	getNumberOfMoveObjectLists 0                                  Get the number of move object lists
+	setNumberOfMoveObjectLists 1 <number>                         Set the number of move object lists
+	getSystemClockTimeFromAllGameServers 0                        Ask every game server to report the system clock time of the box it is running on which is useful to detect out of sync system clock
+	getPlanetaryTimeFromAllGameServers 0                          Ask every game server to report its planetary time
+	requestSameServer        2 <oid1> <oid2>                      Send a request to the planet server to ask for either oid1 or oid2 to be moved if possible to the same game server. Either or neither may be moved.
+	displayTerrain           1 <range in meters>                  Display the generated/ungenerated status of terrain chunks around the current location
+	generateTerrain          1 <range in meters>                  Generate terrain chunks (if the terrain chunks are not currently generated) around the current location
+	purgeTerrain             0                                    Purge all generated terrain chunks (***FOR DEBUGGING ONLY***)
+	listConnectedCharacters  0                                    List all characters currently connected to the cluster.
+	listConnectedCharacterData 1 <oid>                            List the character data for a connected character.
+	listTravelPoints         0 [<planet name> <x> <y> <z>]        List all the travel points on the current or specified planet sorted by the distance from the current or specified location
+	listCharacterLastLoginTimeBrief 1 <within the past nnn number of days> List the count of all characters on this cluster who last logged in within the specified number of days
+	listCharacterLastLoginTimeAfterBrief 6 <yyyy> <mm> <dd> <h> <m> <s> List the count of all characters on this cluster who last logged in after the specified date/time
+	listCharacterLastLoginTimeBeforeBrief 6 <yyyy> <mm> <dd> <h> <m> <s> List the count of all characters on this cluster who last logged in before the specified date/time
+	listCharacterLastLoginTimeBetweenBrief 12 <yyyy> <mm> <dd> <h> <m> <s> <yyyy> <mm> <dd> <h> <m> <s> List the count of all characters on this cluster who last logged in between the specified date/time
+	listCharacterLastLoginTimeDetailed 1 <within the past nnn number of days> List the characters on this cluster who last logged in within the specified number of days (this could be a long list and cause you to get disconnected because too much information is sent to your client)
+	listCharacterLastLoginTimeAfterDetailed 6 <yyyy> <mm> <dd> <h> <m> <s> List the characters on this cluster who last logged in after the specified date/time (this could be a long list and cause you to get disconnected because too much information is sent to your client)
+	listCharacterLastLoginTimeBeforeDetailed 6 <yyyy> <mm> <dd> <h> <m> <s> List the characters on this cluster who last logged in before the specified date/time (this could be a long list and cause you to get disconnected because too much information is sent to your client)
+	listCharacterLastLoginTimeBetweenDetailed 12 <yyyy> <mm> <dd> <h> <m> <s> <yyyy> <mm> <dd> <h> <m> <s> List the characters on this cluster who last logged in between the specified date/time (this could be a long list and cause you to get disconnected because too much information is sent to your client)
+	sendMailToCharacterLastLoginTime 4 <within the past nnn number of days> <from name> <mail subject> <mail body paragraph> ... <mail body paragraph> Sends mail to characters on this cluster who last logged in within the specified number of days
+	sendMailToCharacterLastLoginTimeAfter 9 <yyyy> <mm> <dd> <h> <m> <s> <from name> <mail subject> <mail body paragraph> ... <mail body paragraph> Sends mail to characters on this cluster who last logged in after the specified date/time
+	sendMailToCharacterLastLoginTimeBefore 9 <yyyy> <mm> <dd> <h> <m> <s> <from name> <mail subject> <mail body paragraph> ... <mail body paragraph> Sends mail to characters on this cluster who last logged in before the specified date/time
+	sendMailToCharacterLastLoginTimeBetween 15 <yyyy> <mm> <dd> <h> <m> <s> <yyyy> <mm> <dd> <h> <m> <s> <from name> <mail subject> <mail body paragraph> ... <mail body paragraph> Sends mail to characters on this cluster who last logged in between the specified date/time
+	listCharacterCreateTimeBrief 1 <within the past nnn number of days> List the count of all characters on this cluster created within the specified number of days
+	listCharacterCreateTimeAfterBrief 6 <yyyy> <mm> <dd> <h> <m> <s> List the count of all characters on this cluster created after the specified date/time
+	listCharacterCreateTimeBeforeBrief 6 <yyyy> <mm> <dd> <h> <m> <s> List the count of all characters on this cluster created before the specified date/time
+	listCharacterCreateTimeBetweenBrief 12 <yyyy> <mm> <dd> <h> <m> <s> <yyyy> <mm> <dd> <h> <m> <s> List the count of all characters on this cluster created between the specified date/time
+	listCharacterCreateTimeDetailed 1 <within the past nnn number of days> List the characters on this cluster created within the specified number of days (this could be a long list and cause you to get disconnected because too much information is sent to your client)
+	listCharacterCreateTimeAfterDetailed 6 <yyyy> <mm> <dd> <h> <m> <s> List the characters on this cluster created after the specified date/time (this could be a long list and cause you to get disconnected because too much information is sent to your client)
+	listCharacterCreateTimeBeforeDetailed 6 <yyyy> <mm> <dd> <h> <m> <s> List the characters on this cluster created before the specified date/time (this could be a long list and cause you to get disconnected because too much information is sent to your client)
+	listCharacterCreateTimeBetweenDetailed 12 <yyyy> <mm> <dd> <h> <m> <s> <yyyy> <mm> <dd> <h> <m> <s> List the characters on this cluster created between the specified date/time (this could be a long list and cause you to get disconnected because too much information is sent to your client)
+	sendMailToCharacterCreateTime 4 <within the past nnn number of days> <from name> <mail subject> <mail body paragraph> ... <mail body paragraph> Sends mail to characters on this cluster created within the specified number of days
+	sendMailToCharacterCreateTimeAfter 9 <yyyy> <mm> <dd> <h> <m> <s> <from name> <mail subject> <mail body paragraph> ... <mail body paragraph> Sends mail to characters on this cluster created after the specified date/time
+	sendMailToCharacterCreateTimeBefore 9 <yyyy> <mm> <dd> <h> <m> <s> <from name> <mail subject> <mail body paragraph> ... <mail body paragraph> Sends mail to characters on this cluster created before the specified date/time
+	sendMailToCharacterCreateTimeBetween 15 <yyyy> <mm> <dd> <h> <m> <s> <yyyy> <mm> <dd> <h> <m> <s> <from name> <mail subject> <mail body paragraph> ... <mail body paragraph> Sends mail to characters on this cluster created between the specified date/time
+	freeCtsTest 5 <character create time> <source station id> <source cluster> <target station id> <target cluster> Tests to see if a CTS transaction would be free
+	isFreeCtsSourceCluster 1 <source cluster>                     Checks to see if the specified cluster is a free CTS source cluster
+	freeCtsInfo 0                                                 Display information about what CTS transactions are free
+```
+
 [Configuration_File_Settings.pdf](/uploads/ac6c54ff9eb46b3fb1022f1715d1fe96/Configuration_File_Settings.pdf)
