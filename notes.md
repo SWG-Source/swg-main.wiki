@@ -229,3 +229,4 @@ weather -- Allows testers to change weather locally, on their client to test eff
 * (command driven tool) groundmoblevel <level number> -- Allows the tester to search the creature table by creature level
 * (command driven tool) groundmobplanet <null | planet> -- Allows the tester to search the creature table by p
 ```
+[Configuration_File_Settings.pdf](/uploads/ac6c54ff9eb46b3fb1022f1715d1fe96/Configuration_File_Settings.pdf)
