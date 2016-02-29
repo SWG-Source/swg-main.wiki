@@ -11,7 +11,7 @@ Creatures are defined and identified by their names in datatables/mob/creatures.
 
 Static Spawns
 ==
-Static spawns can be defined/created in several ways. Some are spawned purely using scripts, such as those found in the masterspawner.script files. Otherwise, those that use spawn_tables, or poi_spawner tables, or any of the other datatables in datatables/spawning generally are used in conjunction with theme_park.dungeon.generic_spawner.
+Static spawns can be defined/created in several ways. Some are spawned purely using scripts, such as those found in the masterspawner.script files. Otherwise, those that use spawn_tables, or poi_spawner tables, or any of the other datatables in datatables/spawning generally are used in conjunction with theme_park.dungeon.generic_spawner.  However, some NPC's can be spawned by directly referencing their object/tangible file as well in which case all objvars and scripts are already referenced making spawning a simple matter of direct reference with X,Y,Z and Quaternion information added.
 
 To add a static spawn, first make sure that the worldsnapshot tab you are editing has all of the cells for it's buildings (if any) properly defined. If not, open the worldsnapshot in treexplorer and manually enter each cell below it's parent container's line.
 
@@ -62,9 +62,15 @@ Spawning NPC's or Objects Directly
 ===
 NPC's, Creatures and Objects may be spawned directly if you know the template file for that particular NPC, creature or object.  This spawning method handles many things auto-magically saving the developer time in creating the spawn, but other aspects such as respawn time or behavior are not added, but may exist in the template file itself (.tpf is the uncompiled version).  You may add specific obj vars to an object (such as NPC behavior), but the NPC is not respawned if destroyed.
 
-Such spawns can be placed in the buildout files to spawn named or special NPC's.  The way to call a spawner is much like the areaspawner above, but the extra object vars are NOT needed as they most likely exist in the template (tpf) file.  Below is an example of the lady valarian spawner shown above using Lady Valarian's Conversation script (npc.static_quest.quest_convo):
+Another example of spawning directly can be done by calling the NPC's template file directly (if one exists).  The folder that contains the template file is located in a different location depending on where the NPC is supposed to be spawned (i.e. what planet).  Check this location when spawning NPC's to determine if they are there or not.  In most cases they seem to be located in their respective folders:
+
 ```
--<objid>	0	object/tangible/npc/lady_valarian_spawner.iff	0	865.623	80	1845.21	0.283795	0	0.921845	0	npc.static_quest.quest_convo	$|
+-<objid>	0	object/tangible/npc/tatooine/lady_valarian.iff	0	865.623	80	1845.21	0.283795	0	0.921845	0		$|
+```
+
+Such spawns can be placed in the buildout files to spawn named or special NPC's.  The way to call a spawner is much like the areaspawner above, but the extra object vars are NOT needed as they most likely exist in the template (tpf) file.  Below is an example of the lady valarian spawner shown above.  Keep in mind not all NPC's have (or need even) spawner scripts:
+```
+-<objid>	0	object/tangible/npc/lady_valarian_spawner.iff	0	865.623	80	1845.21	0.283795	0	0.921845	0		$|
 ```
 
 Space.content_tools.npc_spawner Script
@@ -77,7 +83,7 @@ for the NPC you want to add and note the OID of the NPC.
 
 Then you have to add an Spawnegg to the buildout File with the OID of the NPC you want to add, for example: 
 ```
-3795724    1076952    object/tangible/space/content_infrastructure/ground_npc_spawner.iff    11    -3.61827    0.00999999    -8.8941    0.11057    0    0.993868    0    space.content_tools.npc_spawner    $| 
+3795724    1076952    object/tangible/space/content_infrastructure/ground_npc_spawner.iff    11    -3.61827    0.00999999    -8.8941    0.11057    0    0.993868    0        $| 
 ```
 
 Here 3795724 is the OID of the NPC we want to add(this OID has to exist in npc_spawners.tab), 1076952 is a cell.iff, because the NPC in the example was spawned inside a building. (The cell.iff is a child of a building object)
@@ -102,7 +108,7 @@ Be sure to add positional (x,y,z) and rotational (qw,qx,qy,qz) data to the spawn
 ==
 Exterior Spawner Script
 ===
-The exterior_spawner script behaves much the same way as the interior_spawner script, but the spawner spawns NPC's/Creatures immediately and allows you to spawn creatures in the world.  The benefit to this method is that it allows reading of the same files the interior_spawner script reads (the layout is the same).  To create an Exterior Spawn, get the Object ID of the creature/NPC you wish to spawn and add the spawnegg template.  The template contains a reference to the spawner script:
+The exterior_spawner script behaves much the same way as the interior_spawner script, but the spawner spawns NPC's/Creatures immediately and allows you to spawn creatures in the world if they are referenced in the datatables/spawning/poi_spawner/ root folder (note: subfolders located in the poi_spawner folder are not referenced by the exterior spawner).  The benefit to this method is that it allows reading of the same files the interior_spawner script reads (the layout is the same).  To create an Exterior Spawn, get the Object ID of the creature/NPC you wish to spawn and add the spawnegg template.  The template contains a reference to the spawner script:
 ```
 3273733   0    object/tangible/poi/spawnegg/exterior_spawnegg.iff
 ```
