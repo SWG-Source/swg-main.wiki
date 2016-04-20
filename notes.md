@@ -13,7 +13,20 @@ Small blurb about command syntax:
     
     
 # Enabling God Mode (Admin)
-Note: Your localOptions.cfg file must have "adminGodToAll=1" in the [GameServer] section. Alternatively, if you would only like certain users to have access to the God Mode abilities, you can toggle that bool to 0 in localOptions and instead you will need to edit both the "qa_admin" and "us_admin" .tab files with the account username you'd like to have. Set their GodLevel to 55 for all commands and abilities, and their skill to "admin". Then compile it with the miff.exe tool. It is recommended that once you have compiled this file once, you only make future revisions with TRE Explorer as compiling the .tab document can get complex.
+Note: Your localOptions.cfg file must have "adminGodToAll=1" in the [GameServer] section. Alternatively, if you would only like certain users to have access to the God Mode abilities, you can set "adminGodToAll=0" in localOptions and instead you will need to edit the "us_admin" .tab file with the account username you'd like to have.
+If you wanna build your own admin.tab File and add it to the Configs you will need todo this under Login, Connection and Gameserver Configparts.
+
+```
+[LoginServer]
+adminAccountDataTable=datatables/admin/qa_admin.iff
+
+[GameServer]
+adminAccountDataTable=datatables/admin/qa_admin.iff
+
+[ConnectionServer]
+adminAccountDataTable=datatables/admin/qa_admin.iff
+```
+If you wanna use ingame Commands you need to set the skill to admin. If you have problems using skill-level 50 commands try a adminlevel of 55.
 
 Once you have either globally enabled login or have enabled it for your account, login to the game and type:
 
