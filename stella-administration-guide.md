@@ -109,7 +109,7 @@ After this we are ready to prepare the DatabaseServer.
 ### Optional
 
 
-### <a name="centralserver">CentralServer</a>
+## <a name="centralserver">CentralServer</a>
 #### Configuration Parameters
 *clusterName=devcluster*
 ```
