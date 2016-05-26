@@ -128,10 +128,14 @@ drawNetworkIds puts the ObjectID and NetworkID above every objects name.
 Attach QATool:
 
     /script attach test.qatool <your network id>
-    
+  
 To see what QAtool can do:
     
     /qatool
+
+Reload Script (after removing the .class file on the Server and throwing in a new one for example)
+
+     /script.reload terminal.terminal_character_builder
     
 # Server Shutdown
 
