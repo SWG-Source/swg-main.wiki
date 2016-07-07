@@ -19,3 +19,9 @@ Stops the cluster.
 
 ### exit
 Kills the cluster if it is running, then terminates the TaskManager process.
+
+### public
+Sets the ConnectionServer to public
+
+### private
+Sets the ConnectionServer to private
