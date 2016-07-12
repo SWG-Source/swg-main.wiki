@@ -147,11 +147,11 @@ Reload Script (after removing the .class file on the Server and throwing in a ne
     /getPlayerId <player first name only> 
     /script attach test.qatool <id>
 
-# Resteuss
+# Restuss
 
-* Find all the objects in the Imperial and Rebel base with ph1 attached to them, and run completeResteussStageOne on each (4830 80 5829 and 5900 81 5638 for the bases)
-* Go to the center of Resteuss and find the ph1 marker, and execute startResteussStageTwo
-* After Resteuss is fully spawned, create an object 400m away from /waypoint 5192.928223 77.937180 6074.740234 and use any random item to attach a script.
+* Find all the objects in the Imperial and Rebel base with ph1 attached to them, and run completeRestussStageOne on each (4830 80 5829 and 5900 81 5638 for the bases)
+* Go to the center of Restuss and find the ph1 marker, and execute startRestussStageTwo
+* After Restuss is fully spawned, create an object 400m away from /waypoint 5192.928223 77.937180 6074.740234 and use any random item to attach a script.
 
     /script attach theme_park.restuss_event.pvp_region
 
