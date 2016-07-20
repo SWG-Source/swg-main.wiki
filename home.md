@@ -10,3 +10,4 @@
 * [Planetary Map Grid System](planetary-map-grid-system)
 * [Endgame Solo Test Setup](Endgame-Testing-Setup)
 * [Creating Items and adding them to Loot-Tables](create-items-and-add-them-to-loot)
+* [Server Lifetime Management](server-lifetime-management)
