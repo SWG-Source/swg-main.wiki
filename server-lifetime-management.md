@@ -41,6 +41,18 @@ First, set up 2 machines with server instances and default configurations. The p
 
     [CentralServer]
     startConnectionServer=node1:<NODE1_REMOTE_IP>:44463:44464
+    chatServiceBindInterface=eth0
+    connectionServiceBindInterface=eth0
+    commodityServerServiceBindInterface=eth0
+    customerServiceBindInterface=eth0
+    gameServiceBindInterface=eth0
+    planetServiceBindInterface=eth0
+
+    [ConnectionServer]
+    gameServiceBindInterface=eth0
+    chatServiceBindInterface=eth0
+    customerServiceBindInterface=eth0
+    pingPort=44462
 
 #### nodes.cfg
 
