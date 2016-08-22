@@ -166,7 +166,7 @@ Reload Script (after removing the .class file on the Server and throwing in a ne
     /object spawn heroic_echo_stormcommando 
 
 # Beast Master
-
+    Incubator - /object spawn object/tangible/crafting/station/incubator_station.iff
     Isomerase- /object spawn object/tangible/loot/beast/enzyme_1.iff 
     Lyase- /object spawn object/tangible/loot/beast/enzyme_2.iff 
     Hydrolase- /object spawn object/tangible/loot/beast/enzyme_3.iff 
