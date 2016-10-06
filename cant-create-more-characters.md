@@ -1,4 +1,4 @@
-=Can't create more characters?=
+# Can't create more characters?
 
 Check the default_char_limits table and adjust accordingly:
 
