@@ -125,5 +125,5 @@ Then recreate the user per the previous instructions.
 
 ### Increate open connection limit
 
-SQL> alter system set sessions=300 scope=spfile; 
-SQL> alter system set processes=300 scope=spfile;
+     SQL> alter system set sessions=300 scope=spfile; 
+     SQL> alter system set processes=300 scope=spfile;
