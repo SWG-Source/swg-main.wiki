@@ -80,6 +80,8 @@ drawNetworkIds puts the ObjectID and NetworkID above every objects name.
     # Teleports your character to Station Gamma.
     /npeGoToTansariiStation
     # Teleports your character to Tansarii Station.
+    /object moveToMe <obj_id>
+    # Teleports (or moves) the object with obj_id to your current location (works on players if you know their obj_id)
 
 # Basic God Mode Commands - Managing Your Character
 
