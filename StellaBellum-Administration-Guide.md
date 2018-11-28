@@ -10,29 +10,12 @@
 * [Installation](#installation)
  * [GameServer](#gameserver)
  * [DatabaseServer](#databaseserver)
+
  * [AuthenticationSystem](#authenticationsystem)
  * [Optional](#optional)
- 
-* [Authentication](#authentication)
- * [Enabling Authentication](#enabling-authentication)
- * [Banning Accounts](#banning-accounts)
- * [Suspending Accounts](#suspending-accounts)
- * [Admintables](#admintables)
-
-* [LoginServer](loginserver)
- * Configuration Parameters
-
-* [GameServer](#gameserver)
- * Configuration Parameters
-
-* [ConnectionServer](#connectionserver)
- * Configuration Parameters
 
 * [CentralServer](#centralserver)
- * Configuration Parameters
- 
 * [PlanetServer](#planetserver)
- * Configuration Parameters
 
 ## Getting Started
 If you come here, you most likely used a SOE-SWG Source Server in the past, if you have been working with other Linux-Releases you will find yourself 
