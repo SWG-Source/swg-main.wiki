@@ -2,7 +2,7 @@
 
 ## Index
 
-* [Getting Started](#get_started)
+* [Getting Started](#getting_started)
  * [Architecture](stella-administration-guide#arch)
  * [Services](stella-administration-guide#services)
 
@@ -47,7 +47,7 @@
 * [PlanetServer](stella-administration-guide#planetserver)
  * Configuration Parameters
 
-## <a name"get_started">Getting Started</a>
+## Getting Started
 If you come here, you most likely used a SOE-SWG Source Server in the past, if you have been working with other Linux-Releases you will find yourself 
 in a familiar environment. There are some differences tough that you encounter with the stellab Version.
 * 64bit Linux using 32bit Binarys
