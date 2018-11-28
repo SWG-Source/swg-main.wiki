@@ -2,7 +2,7 @@
 
 ## Index
 
-* [Getting Started](stella-administration-guide#get_started)
+* [Getting Started](#get_started)
  * [Architecture](stella-administration-guide#arch)
  * [Services](stella-administration-guide#services)
 
