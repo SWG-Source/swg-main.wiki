@@ -1,3 +1,5 @@
+NOTE: This Wiki is for reference only and only applies to a specific version of the StellaBellum development VM.  This is NOT FOR USE with SWGSource.  That being said, you may find some of this useful knowledge.
+
 # Debian SID SWGMasters Developer VM (PRIVATE REPO ONLY)
 
 ## Download
