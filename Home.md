@@ -1,5 +1,5 @@
-# Star Wars Galaxies - NGE Server
-
+# SWG-Source Wiki Home Page
+This is the home page for the SWG Source Wiki.  Here you will find a collection of documents that help with the creation, execution and maintenance of the SWG Source code.  This Wiki and this repository is meant for learning purposes only and provides a place where you can learn about the SWG Source code and server.
 ## StellaBellum Original Documentation
 * [Adding NPC's](Adding_NPCs)
 * [Allowing outside players](Dmz)
