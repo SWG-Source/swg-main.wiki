@@ -1,0 +1,1 @@
+[Rich Vogel](https://www.mobygames.com/developer/sheet/view/developerId,26530/)
