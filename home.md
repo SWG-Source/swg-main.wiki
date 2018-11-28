@@ -1,5 +1,6 @@
 # Star Wars Galaxies - NGE Server
 
+## StellaBellum Original Documentation
 * [Adding NPC's](Adding_NPCs)
 * [Allowing outside players](Dmz)
 * [Commands And Notes](notes)
