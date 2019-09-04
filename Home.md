@@ -8,7 +8,7 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 * Placeholder - Enabling External Access To Your Server
 * [Transferring Your Database To A New Server](https://github.com/SWG-Source/swg-main/wiki/Transferring-Your-Database-To-A-New-Server-%5Bversion-1.0%5D)
 ## StellaBellum Original Documentation
-* [Adding NPC's](Adding_NPCs)
+* [Adding NPCs](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-Adding-NPCs)
 * [Allowing outside players](Dmz)
 * [Commands And Notes](notes)
 * [SQL : Can't create more toons?](cant-create-more-characters)
