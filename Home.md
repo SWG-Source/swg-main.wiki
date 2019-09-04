@@ -9,14 +9,14 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 * [Transferring Your Database To A New Server](https://github.com/SWG-Source/swg-main/wiki/Transferring-Your-Database-To-A-New-Server-%5Bversion-1.0%5D)
 ## StellaBellum Original Documentation
 * [Adding NPCs](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-Adding-NPCs)
-* [Allowing outside players](Dmz)
-* [Commands And Notes](notes)
-* [SQL : Can't create more toons?](cant-create-more-characters)
-* [Datatable Coordinates Explained](Datatable_Coordinates)
-* [Server Data Files](data)
-* [SOE Dev Info](soe-dev-info)
-* [Oracle Linux and DB Setup](oracle)
-* [Planetary Map Grid System](planetary-map-grid-system)
-* [Endgame Solo Test Setup](Endgame-Testing-Setup)
-* [Creating Items and adding them to Loot-Tables](create-items-and-add-them-to-loot)
-* [Server Lifetime Management](server-lifetime-management)
+* [Allowing outside players](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-Allowing-External-Game-Server-Access)
+* [Commands And Notes](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-Random-Commands-and-Other-Notes)
+* SQL : Can't create more toons?
+* Datatable Coordinates Explained
+* Server Data Files
+* SOE Dev Info
+* Oracle Linux and DB Setup
+* Planetary Map Grid System
+* Endgame Solo Test Setup
+* Creating Items and adding them to Loot-Tables
+* Server Lifetime Management
