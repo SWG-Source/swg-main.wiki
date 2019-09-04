@@ -13,9 +13,9 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 * [Commands And Notes](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-Random-Commands-and-Other-Notes)
 * [SQL : Can't create more toons?](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-Increasing-the-Cluster's-Maximum-Character-Amount)
 * [Datatable Coordinates Explained](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-Datatable-Coordinates)
-* Server Data Files
-* SOE Dev Info
-* Oracle Linux and DB Setup
+* [Server Data Files](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-Development-VM-Setup)
+* [SOE Dev Info](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-SOE-Developer-Info)
+* [Oracle Linux and DB Setup](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-Oracle-Install-and-Setup)
 * [Planetary Map Grid System](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-Planetary-Map-Grid-System)
 * [Endgame Solo Test Setup](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-Endgame-Testing-Setup)
 * [Creating items and adding them to loot tables](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-Creating-New-Items)
