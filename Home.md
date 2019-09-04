@@ -3,6 +3,8 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 ## How to Build
 * [Building SWG with ANT](Building-SWG-with-ANT)
 * [Restricting God Mode To Specific Accounts](https://github.com/SWG-Source/swg-main/wiki/Enabling-Admin---God-Mode-Restriction---Limit-Admin-Commands-To-Specific-Accounts)
+* Placeholder - Enabling Auth To Make Accounts Require Passwords For Login
+* Placeholder - Enabling External Access To Your Server
 * [Transferring Your Database To A New Server](https://github.com/SWG-Source/swg-main/wiki/Transferring-Your-Database-To-A-New-Server-%5Bversion-1.0%5D)
 ## StellaBellum Original Documentation
 * [Adding NPC's](Adding_NPCs)
