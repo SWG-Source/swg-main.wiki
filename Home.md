@@ -2,6 +2,7 @@
 This is the home page for the SWG Source Wiki.  Here you will find a collection of documents that help with the creation, execution and maintenance of the SWG Source code.  This Wiki and this repository is meant for learning purposes only and provides a place where you can learn about the SWG Source code and server.
 ## How to Build
 * [Building SWG with ANT](Building-SWG-with-ANT)
+* [Restricting God Mode To Specific Accounts] (Enabling-Admin---God-Mode-Restriction---Limit-Admin-Commands-To-Specific-Accounts)
 ## StellaBellum Original Documentation
 * [Adding NPC's](Adding_NPCs)
 * [Allowing outside players](Dmz)
