@@ -1,6 +1,7 @@
 # SWG-Source Wiki Home Page
 This is the home page for the SWG Source Wiki.  Here you will find a collection of documents that help with the creation, execution and maintenance of the SWG Source code.  This Wiki and this repository is meant for learning purposes only and provides a place where you can learn about the SWG Source code and server.
 ## How to Build
+* Placeholder - Initial Setup Of The Virtual Machine
 * [Building SWG with ANT](Building-SWG-with-ANT)
 * [Restricting God Mode To Specific Accounts](https://github.com/SWG-Source/swg-main/wiki/Enabling-Admin---God-Mode-Restriction---Limit-Admin-Commands-To-Specific-Accounts)
 * Placeholder - Enabling Auth To Make Accounts Require Passwords For Login
