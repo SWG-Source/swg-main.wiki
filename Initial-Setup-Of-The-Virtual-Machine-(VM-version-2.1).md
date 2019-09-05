@@ -14,7 +14,8 @@ Our next key task is to collect some information about your network so that you 
 **(1) Choosing a static IP Address for the VM**
 Your home router automatically provides devices with an IP address. It does that by having a setting known as a "DHCP Range" (Dynamic Host Configuration Protocol) and we need to know the first and last address within that range so we can choose a free / empty / vacant address for the VM. The reason we need to do that is so that at some later time if a device connects to your router it does not get assigned the same address as you chose for your VM. So the router will handle that sort of dynamic IP assignment and your VM will instead have a static IP address. The majority of home routers give out addresses in the 192.168.x.x format. You can see the range I have set up on my router in this screenshot:
 ![](https://i.imgur.com/CPMudm3.jpg)
-The DHCP range there goes from 192.168.1.20 to 192.168.1.50 so we know to avoid those addresses. We also have to take into account that the router itself has an IP address and we need to know that too. 
+The DHCP range there goes from 192.168.1.20 to 192.168.1.50 so we know to avoid those addresses. We also have to take into account that the router itself has an IP address and we need to know that too.
+
 ![](https://i.imgur.com/gsu16Ek.jpg)
 That screenshot gives us two important pieces of information....the router's IP and the subnet mask for the network. Firstly that means that we now know to avoid 192.168.1.254 when choosing the address for the VM. Secondly we need to know why that subnet mask is so crucial. 
 
