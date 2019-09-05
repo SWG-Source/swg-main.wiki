@@ -241,12 +241,36 @@ This verifies that the VM can use DNS servers on the internet to resolve hostnam
 
 ![](https://i.imgur.com/rU3lZAw.jpg)
 
+# Creating The First Snapshot
+This is a good point at which to make a save point / restore point / snapshot of the current state of the VM so that you can get back to this moment if you ever need to. Open up Virtualbox, locate the VM in the list and click on the icon just to the right of the VM's name.
+
+![](https://i.imgur.com/WSwie2R.jpg)
+
+Click on the **Snapshots** item:
+
+![](https://i.imgur.com/vG8Eiea.jpg)
+
+Click on the **Take** button:
+
+![](https://i.imgur.com/YLx1drd.jpg)
+
+You should then be presented with this screen:
+
+![](https://i.imgur.com/mIPIceQ.jpg)
+
+Name the snapshot something that makes sense to you so that you will understand it's purpose later on:
+
+![](https://i.imgur.com/wQcDGL2.jpg)
+
+You will then see this progress bar:
+
+![](https://i.imgur.com/QrTzTXi.jpg)
+
+You now have a backup of the VM as it currently stands i.e. with full connectivity but no work done on the SWG server yet.
+
 
 
 =================================
-
-
-snapshot 1
 
 building the server
 
