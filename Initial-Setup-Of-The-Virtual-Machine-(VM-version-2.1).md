@@ -67,7 +67,30 @@ Wait for the dialog box to show progress has been completed so we can continue o
 
 ![](https://i.imgur.com/VmQk90I.jpg)
 
-# Configuring The IP Address Inside The VM
+# Setting Up The Virtual Hardware
+This section is all about making final adjustments to the VM before we boot it up. Open up Virtualbox, locate the VM in the list and click on **Settings**.
+
+![](https://i.imgur.com/wHhpz4T.jpg)
+
+![](https://i.imgur.com/C2S8uX0.jpg)
+
+Let's start by setting up the VM to allow us to copy and paste text into and out of it. This isn't a requirement but the functionality of having this feature can come in handy. Click General and then open the **Advanced** tab. Set the "Shared Clipboard" and "Drag 'n' Drop" to **Bidirectional**.
+
+![](https://i.imgur.com/fTu2hHm.jpg)
+
+We now have another opportunity to adjust the RAM allocation, click System and then **Motherboard**:
+
+![](https://i.imgur.com/YkZfRYt.jpg)
+
+Next up is System and then **Processor** where we have another chance to adjust the CPU core allocation:
+
+![](https://i.imgur.com/6a13PoP.jpg)
+
+This next one is critical to get right. Click Network and then **Adapter 1**:
+
+![](https://i.imgur.com/o296aR0.jpg)
+
+
 
 
 =================================
