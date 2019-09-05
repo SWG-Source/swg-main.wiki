@@ -131,6 +131,7 @@ Once that part is successful you will see this desktop environment:
 ![](https://i.imgur.com/cAH6hb8.jpg)
 
 If you look at the information along the right side of the desktop you will notice that the IP Address there is something we have been randomly asssigned (dynamically...DHCP) by the router. That will not work for our purposes and so we need to change that to be the static IP address that we settled upon earlier in this guide. The next phase of this process is likely the most common point of failure for people trying to get this VM up and running the SWG Server. Getting this part right will make everything else relatively easy to do.
+
 =================================
 
 
