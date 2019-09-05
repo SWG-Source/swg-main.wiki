@@ -61,11 +61,11 @@ Click Next and you will be presented with a screen where you can specify what re
 
 You can adjust up or down the amount of CPU cores allocated and also the amount of system RAM to suit your personal preference and / or system capabilities. Once you have completed your selections click **Import**. 
 
-![](https://i.imgur.com/VmQk90I.jpg)
+![](https://i.imgur.com/C0cB6Aa.jpg)
 
 Wait for the dialog box to show progress has been completed so we can continue on to the next portion of the process.
 
-![](https://i.imgur.com/C0cB6Aa.jpg)
+![](https://i.imgur.com/VmQk90I.jpg)
 
 
 =================================
