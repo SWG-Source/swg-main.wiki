@@ -171,10 +171,24 @@ When you try to save your changes you will be prompted for a password (hint: it'
 
 ![](https://i.imgur.com/XD4WS9T.jpg)
 
+# Updating the HOSTS File
+
+Just as the DNS servers work to resolve names like github.com to IP addresses you have a file inside the VM which does the exact same job but internally, the **hosts** file. It's basically local network DNS. The Oracle service on the VM that runs the database needs to be able to send and receive data to a host called swg (your VM's default name). The downloaded OVA file that you used to create your VM is configured by default to use the IP address that was originally assigned to the VM when it was created. That address will not match the static IP address you chose for your VM (192.168.1.100) earlier and so we need to update that file. To do this open a terminal window: 
+
+![](https://i.imgur.com/PHOmJSj.jpg)
+
+
+
+
+
+# Testing IP Connectivity For The VM
+
 =================================
 
 
-connectivity / IP setup
+
+hosts file
+ping tests
 
 building the server
 starting the server
