@@ -313,10 +313,29 @@ When the process completes you will see this screen:
 
 ![](https://i.imgur.com/k0xX34r.jpg)
 
-=================================
+# How To Stop The Server
+Open up a terminal window and navigate to the swg-main folder by typing **cd swg-main** and then run ant stop to begin the shutdown procedure. It will look like this once complete: 
 
-stopping the server
+![](https://i.imgur.com/NW44562.jpg)
 
-snapshot 2
+# Taking A Second Snapshot
+Now that the SWG server is built and operational it's a prudent step to make another backup. So once more open the Virtualbox main menu, click the icon on the right side of the entry for your VM, click the snapshots button and then click on the **Take** icon at the top of the window.
 
-connecting with the game client
+![](https://i.imgur.com/53mwO2Q.jpg)
+
+Name the snapshot something that will remind you that it's for a freshly compiled server.
+
+![](https://i.imgur.com/s8YbPvk.jpg)
+
+Once the progress bar completes you have a backup made that can return you to the moment where your server first worked.
+
+![](https://i.imgur.com/i6M80b6.jpg)
+
+# Connecting The Game Client To Your VM / SWG Server
+The first thing you need for this is the game client which you can download by logging onto the SWG Source Discord, going into the #General channel and using the **!client** command to get the link. Once you have the SWG client on your PC open up the main folder and locate the **login.cfg** file.
+
+Open the file in any text editor (notepad / notepad++) depending on your personal preference and then locate the line that starts with _loginServerAddress0=_ and then replace whatever IP address is there with the static IP address of your VM. It should look like this: 
+
+![](https://i.imgur.com/N66Q4NV.jpg)
+
+Save the changes and then launch the client so it can connect to your server.
