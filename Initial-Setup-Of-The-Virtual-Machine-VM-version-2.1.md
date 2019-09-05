@@ -177,9 +177,36 @@ Just as the DNS servers work to resolve names like github.com to IP addresses yo
 
 ![](https://i.imgur.com/PHOmJSj.jpg)
 
+The first thing to do is elevate our privileges within this terminal (go into admin mode). Type in su root and hit enterto do that.
 
+![](https://i.imgur.com/Ksvtxku.jpg)
+![](https://i.imgur.com/3AOuS5e.jpg)
 
+Type in the password (it's swg) and hit enter. You won't see any indication on the screen that you typed any characters in. That's a security feature to ensure that anybody snooping over your shoulder doesn't know who many characters are in your password. You should then see this screen:
 
+![](https://i.imgur.com/MJN6y6a.jpg)
+
+Now we need to begin to edit the hosts file by using this command: **nano /etc/hosts**
+
+![](https://i.imgur.com/dNhORQ9.jpg)
+
+The initial state of this file includes two entries for the swg hostname as shown here:
+
+![](https://i.imgur.com/3498t5t.jpg)
+
+We only need one of these for our purposes so you can remove the first one alter the second one to use static IP address of the VM (192.168.1.100):
+
+![](https://i.imgur.com/5OyiXFh.jpg)
+
+Now press ctrl and o to write out (save) your changes. The bottom of the terminal window will show you the filename it will save your changes to, just hit **enter**.
+
+![](https://i.imgur.com/PQcsWFG.jpg)
+
+You can then see confirmation at the bottom of the window that your changes have been saved / written.
+
+![](https://i.imgur.com/3aJrg3z.jpg)
+
+Before we proceed any further... **REBOOT THE VM**
 
 # Testing IP Connectivity For The VM
 
