@@ -8,9 +8,30 @@ You will also need the client extensions from the same page, both are highlighte
 
 The next piece of the puzzle is the virtual machine itself which you can get in a couple of ways. This link is to the current version as of the time of this guide being written (https://drive.google.com/open?id=1egpkSIvFo0jqtGmp11CDpCHYVYZKCwHo). To ensure that you have the latest version you should go into the General channel of the SWG Source [Discord server](https://discord.gg/juBRZU7) and use this command: **!vm**
 
+# Pre-configuration Info Gathering
+Our next key task is to collect some information about your network so that you can be ready to supply key values when the VM / server needs them during the setup phase. It is very, very easy to get lost in the weeds with this part of the process as networking can be confusing. The primary cause of that confusion is that you first need to know what information you need but then you have to understand it in the context of YOUR network. I'm going to attempt to alleviate some of that by explaining (over explaining?) each piece of information as you gather it.
+
+**(1) Choosing a static IP Address for the VM**
+Your home router automatically provides devices with an IP address. It does that by having a setting known as a "DHCP Range" (Dynamic Host Configuration Protocol) and we need to know the first and last address within that range so we can choose a free / empty / vacant address for the VM. The reason we need to do that is so that at some later time if a device connects to your router it does not get assigned the same address as you chose for your VM. So the router will handle that sort of dynamic IP assignment and your VM will instead have a static IP address. The majority of home routers give out addresses in the 192.168.x.x format. You can see the range I have set up on my router in this screenshot:
+![](https://i.imgur.com/CPMudm3.jpg)
+The DHCP range there goes from 192.168.1.20 to 192.168.1.50 so we know to avoid those addresses. We also have to take into account that the router itself has an IP address and we need to know that too. 
+![](https://i.imgur.com/gsu16Ek.jpg)
+That screenshot gives us two important pieces of information....the router's IP and the subnet mask for the network. Firstly that means that we now know to avoid 192.168.1.254 when choosing the address for the VM. Secondly we need to know why that subnet mask is so crucial. 
+
+![](https://i.imgur.com/haCZi2J.jpg)
+To understand the subnet mask if you look at that screenshot you can see how the four pieces of the IP address are paired up with the four pieces of the subnet mask. As in 192 from the IP address is matched up with the first 255 in the subnet mask. A relatively easy way to think of this IP address / subnet mask combination purpose is like how real world mail / snail mail works. The bare minimum information for a letter to be delivered in a very small town would be the street name and the house number on that street. So the subnet mask is used to split the IP address into the equivalent of a street name and a house number. Any part of the IP address that is paired with a 255 in the subnet mask is part of the "street name" and anything else left behind is the "house number". In this example that means we have 192 paired with a 255, 168 paired with a 255 and 1 paired with 255 leaving 254 paired with a 0. So that gives us the following:
+
+_street name / network address = 192.168.1.0_
+
+_house number / host address = 254_
+
+The subnet mask has now served it's purpose, we can see that hosts are identified on the network by having a different number in that house number / host address slot (host is just another word for a device on the network such as a PC or VM). So....192.168.1 is the street and x.x.x.20 or x.x.x.45 or x.x.x.254 are all different houses on that street. 
 
 
-gathering info before starting
+
+
+
+
 
 importing the ova
 configuring the virtual hardware
