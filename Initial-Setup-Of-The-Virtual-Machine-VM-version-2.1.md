@@ -268,11 +268,38 @@ You will then see this progress bar:
 
 You now have a backup of the VM as it currently stands i.e. with full connectivity but no work done on the SWG server yet.
 
+# Building The SWG Server
+Now it's time to start compiling the SWG server itself. This process is completely automated so once you see that it is active you are looking at about 60 mins where you have nothing to do but watch progress on the screen. At some points it will look like nothing is happening (e.g. compile_tpf) but wait it out and you will see more updates on the screen before too long. Upon completion the terminal window will close, returning you to the desktop. 
 
+To get things up and running you need to run the SWG INSTALL SCRIPT RUN ONCE script from the desktop icon:
+
+![](https://i.imgur.com/PyExKtk.jpg)
+
+The following sequence of screenshots show the process unfolding at various intervals:
+
+![](https://i.imgur.com/HOzVIP3.jpg)
+![](https://i.imgur.com/iEmNPar.jpg)
+![](https://i.imgur.com/5h76uIy.jpg)
+![](https://i.imgur.com/hG0lXKf.jpg)
+![](https://i.imgur.com/29VLC77.jpg)
+![](https://i.imgur.com/9PiGDM9.jpg)
+![](https://i.imgur.com/G4j7HvS.jpg)
+![](https://i.imgur.com/BI2lOrL.jpg)
+![](https://i.imgur.com/oa0EdHM.jpg)
+![](https://i.imgur.com/LFV0E9l.jpg)
+![](https://i.imgur.com/OvzqxmC.jpg)
+![](https://i.imgur.com/nxOORB8.jpg)
+![](https://i.imgur.com/cYD9uoM.jpg)
+![](https://i.imgur.com/2mTrqJu.jpg)
+![](https://i.imgur.com/KDm8yoy.jpg)
+![](https://i.imgur.com/m0fw5HG.jpg)
+![](https://i.imgur.com/ymQgrF7.jpg)
+
+Now that the server has compiled, it's time to start it up.
+
+# How To Start The SWG Server
 
 =================================
-
-building the server
 
 starting the server
 
