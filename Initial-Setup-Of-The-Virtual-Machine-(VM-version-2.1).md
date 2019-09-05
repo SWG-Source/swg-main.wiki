@@ -31,13 +31,20 @@ _house number / host address = 254_
 
 The subnet mask has now served it's purpose, we can see that hosts are identified on the network by having a different number in that house number / host address slot (host is just another word for a device on the network such as a PC or VM). So....192.168.1 is the street and x.x.x.20 or x.x.x.45 or x.x.x.254 are all different houses on that street. 
 
-Having this information now allows me to choose **192.168.1.100** as the static address for the VM.
+Having this information now allows me to choose **192.168.1.100** as the static address for the VM. Using that address will avoid the DHCP range and the router (x.x.x.20 to x.x.x.50 and x.x.x.254 for the router). We can apply that IP address to the VM in multiple ways and we will deal with those later in this guide.
+
+
+# Importing The OVA File
+The OVA (Oracle Virtual Appliance) file that you downloaded earlier needs to be imported into Virtualbox so that we can then get the SWG server up and running. The process is relatively straight forward. First things first, open up Virtualbox then use the option to "Import Appliance":
+
+![](https://i.imgur.com/x1ZcTwt.jpg)
 
 
 
 
 
-importing the ova
+
+
 configuring the virtual hardware
 connectivity / IP setup
 
