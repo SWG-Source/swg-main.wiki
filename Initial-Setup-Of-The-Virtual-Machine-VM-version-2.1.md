@@ -209,16 +209,49 @@ You can then see confirmation at the bottom of the window that your changes have
 Before we proceed any further... **REBOOT THE VM**
 
 # Testing IP Connectivity For The VM
+This sectional is completely optional but is a solid way to know that your VM is operating as required from a connectivity standpoint. Before doing these tests you need to know that using ctrl+c (press and hold ctrl then press c) will terminate the command being run. This is how you can do one test, stop it and move on to the next one.
+
+Test #1 - **ping localhost** 
+This will establish that TCP/IP is working within the VM, if this fails then the VM is fundamentally borked and to save time you should delete it, extract a new one from the OVA file and start all over again.
+
+![](https://i.imgur.com/aZDMYH7.jpg)
+
+Test #2 - **ping 192.168.1.100**
+This will establish that the static IP we chose and assigned to the VM is working properly. If this fails then you should revisit the section of this guide about assigning the static IP address and identify where a mistake was made.
+
+![](https://i.imgur.com/lDT6u4U.jpg)
+
+Test #3 - **ping 192.168.1.254**
+This will establish that the VM is able to communicate with the router. If this fails then you should check the IP setup and ensure that the gateway value was entered correctly and the netmask also.
+
+![](https://i.imgur.com/4bRiwHZ.jpg)
+
+Test #4 - **ping google 8.8.8.8**
+This will establish that the VM can send traffic through the router to the internet. If this fails then you should check that your internet connection is actually working and then check the gateway value in the IP configuration of the VM.
+
+![](https://i.imgur.com/raEU3PR.jpg)
+
+Test #5 - **ping swg**
+This verifies that the update to the hosts file was successful. You should see responses coming from the static IP you assigned to the VM. If this fails then you need to check the changes made to the hosts file and correct those where needed.
+
+![](https://i.imgur.com/At9iOez.jpg)
+
+Test #6 - **ping google.com**
+This verifies that the VM can use DNS servers on the internet to resolve hostnames. If this fails then you should check that the DNS configuration is correct. You can also swap out the 8.8.8.8 in the configuration for 8.8.4.4 or even 1.1.1.1 just in case the primary google DNS server isn't available for some reason.
+
+![](https://i.imgur.com/rU3lZAw.jpg)
+
+
 
 =================================
 
 
-
-hosts file
-ping tests
+snapshot 1
 
 building the server
 starting the server
 stopping the server
+
+snapshot 2
 
 connecting with the game client
