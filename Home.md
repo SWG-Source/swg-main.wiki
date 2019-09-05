@@ -3,9 +3,9 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 ## How to Build
 * [Initial Setup Of The Virtual Machine](https://github.com/SWG-Source/swg-main/wiki/Initial-Setup-Of-The-Virtual-Machine-VM-version-2.1) 
 * [Building SWG with ANT](Building-SWG-with-ANT)
-* [Restricting God Mode To Specific Accounts](https://github.com/SWG-Source/swg-main/wiki/Enabling-Admin---God-Mode-Restriction---Limit-Admin-Commands-To-Specific-Accounts)
 * Placeholder - How To Update The Server
 * Placeholder - How To Update The Client
+* [Restricting God Mode To Specific Accounts](https://github.com/SWG-Source/swg-main/wiki/Enabling-Admin---God-Mode-Restriction---Limit-Admin-Commands-To-Specific-Accounts)
 * Placeholder - Enabling Auth To Make Accounts Require Passwords For Login
 * Placeholder - Enabling External Access To Your Server
 * [Transferring Your Database To A New Server](https://github.com/SWG-Source/swg-main/wiki/Transferring-Your-Database-To-A-New-Server-%5Bversion-1.0%5D)
