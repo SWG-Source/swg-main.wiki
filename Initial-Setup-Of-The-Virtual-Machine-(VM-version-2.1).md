@@ -49,6 +49,8 @@ The OVA (Oracle Virtual Appliance) file that you downloaded earlier needs to be 
 
 ![](https://i.imgur.com/x1ZcTwt.jpg)
 
+Click the folder icon to open up the menu where you can navigate to where you downloaded the OVA file earlier, it looks like this:
+
 ![](https://i.imgur.com/pWr97gj.jpg)
 
 ![](https://i.imgur.com/GHQSkbb.jpg)
