@@ -249,7 +249,9 @@ This verifies that the VM can use DNS servers on the internet to resolve hostnam
 snapshot 1
 
 building the server
+
 starting the server
+
 stopping the server
 
 snapshot 2
