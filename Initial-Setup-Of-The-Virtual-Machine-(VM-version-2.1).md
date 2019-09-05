@@ -33,6 +33,16 @@ The subnet mask has now served it's purpose, we can see that hosts are identifie
 
 Having this information now allows me to choose **192.168.1.100** as the static address for the VM. Using that address will avoid the DHCP range and the router (x.x.x.20 to x.x.x.50 and x.x.x.254 for the router). We can apply that IP address to the VM in multiple ways and we will deal with those later in this guide.
 
+**Assessing Your CPU & RAM**
+When we set up the VM later on we will need to know how many cores from the CPU and how much RAM we can / should allocate. We can get to that information in multiple ways but let's go with the quickest.  Right click on any blank / empty spot of your Windows taskbar along the bottom of the screen (unless you've moved it elsewhere). Choose **Task Manager** from the menu. Once it is open, click on the **Performance** tab at the top and you will see a screen like this:
+
+![](https://i.imgur.com/KcTHEQP.jpg)
+
+The first thing to note here is that this CPU has 8 cores and 16 logical processors (threads). So I would recommend that we would allocate 8 or less cores to the VM to avoid assigning logical processors / threads. 
+
+We can also see in that screenshot that this PC has 64GB of RAM. The recommended amount of RAM to allocate to the VM is 16GB. That assumes that you want to run all zones (ground & space) at all times. If you need to allocate less RAM because your computer cannot afford 16GB then you can test that out by cutting down to 14GB or 12GB and seeing what the VM performance is like. The easier way to do that is just assign something like 4GB to the VM and then disable all but one or two zones in the cfg files within the VM (more on that later). For testing purposes I have run the VM with 4GB RAM allocated and just Tatooine (ground & space) active, that allows me to test something and restart the server quite quickly as I'm not trying to reload every zone for each reboot. In other words, there is some personal choice here in order to tailor the performance / experience to your particular setup.
+
+
 
 # Importing The OVA File
 The OVA (Oracle Virtual Appliance) file that you downloaded earlier needs to be imported into Virtualbox so that we can then get the SWG server up and running. The process is relatively straight forward. First things first, open up Virtualbox then use the option to "Import Appliance":
