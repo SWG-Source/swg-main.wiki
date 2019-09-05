@@ -27,7 +27,7 @@ _house number / host address = 254_
 
 The subnet mask has now served it's purpose, we can see that hosts are identified on the network by having a different number in that house number / host address slot (host is just another word for a device on the network such as a PC or VM). So....192.168.1 is the street and x.x.x.20 or x.x.x.45 or x.x.x.254 are all different houses on that street. 
 
-
+Having this information now allows me to choose **192.168.1.100** as the static address for the VM.
 
 
 
