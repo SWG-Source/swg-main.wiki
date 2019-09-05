@@ -49,9 +49,13 @@ The OVA (Oracle Virtual Appliance) file that you downloaded earlier needs to be 
 
 ![](https://i.imgur.com/x1ZcTwt.jpg)
 
+![](https://i.imgur.com/pWr97gj.jpg)
 
+![](https://i.imgur.com/GHQSkbb.jpg)
 
+![](https://i.imgur.com/FuO9uFB.jpg)
 
+![](https://i.imgur.com/C0cB6Aa.jpg)
 
 
 
