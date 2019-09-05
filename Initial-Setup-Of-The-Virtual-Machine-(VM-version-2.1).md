@@ -67,10 +67,12 @@ Wait for the dialog box to show progress has been completed so we can continue o
 
 ![](https://i.imgur.com/VmQk90I.jpg)
 
+# Configuring The IP Address Inside The VM
+
 
 =================================
 
-configuring the virtual hardware
+
 connectivity / IP setup
 
 building the server
