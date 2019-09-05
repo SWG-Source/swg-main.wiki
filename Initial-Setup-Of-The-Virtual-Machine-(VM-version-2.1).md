@@ -96,7 +96,22 @@ Having "Attached To" set to use the network card your PC uses to get to the inte
 
 The "Name" field is where you identify the specific network card that your PC is using to access the internet, not the VM, the actual physical network card in your PC that is connected to your router.
 
-There is one more useful piece of information in this screen that we can use for something advanced later on. 
+There is one more useful piece of information in this screen that we can use for something advanced later on. Take note of the MAC Address field here. You can copy and paste the value into a text file if you choose to. This can later be used to inform your router that when it sees a request from this MAC Address to be assigned an IP Address that a specific one should be provided, this is known as a DHCP Reservation but that's not needed at this point in the process. 
+
+This next one is optional too, it allows for faster USB transfer rates by allowing the VM to use USB 3.0 which can be helpful when transferring files into and out of the VM using USB devices. Go to USB then select **USB 3.0 (xHCI) Controller**:
+
+![](https://i.imgur.com/1CsoDbD.jpg)
+
+Yet another optional piece comes up next, the ability to have a folder sitting on your PC which shows up inside the VM too. This is the method I typically use when doing dev / restoration work inside the VM and find myself needing to share files back and forth. Go to Shared Folders and you will see this: 
+
+![](https://i.imgur.com/si5fAf4.jpg)
+
+Click the Add Shared Folder icon over on the right side of the window to get this screen:
+
+![](https://i.imgur.com/qcBuC3E.jpg)
+
+Click the drop down arrow on the "Folder Path" dialog box to get this screen:
+
 
 
 =================================
