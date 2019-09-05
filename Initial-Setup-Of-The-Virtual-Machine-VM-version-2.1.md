@@ -298,10 +298,22 @@ The following sequence of screenshots show the process unfolding at various inte
 Now that the server has compiled, it's time to start it up.
 
 # How To Start The SWG Server
+On your desktop you have a shortcut for Terminator and another on the taskbar at the bottom. 
+
+![](https://i.imgur.com/MXlpqoy.jpg)
+
+When you run Terminator you will see the signature quad panel layout. In the lower right pane you need to type **./stationchat** and in the left lower pane you need to type **./startServer.sh** : 
+
+![](https://i.imgur.com/LK7hEwA.jpg)
+Run each of those commands and you will see both servers begin their startup sequences. Depending on the resources allocated to the VM and how many ground / space zones you are running the time to completion will vary. On my system it takes about seven minutes for all zones to boot up but I've seen it take up to 15 minutes for lesser systems.
+
+![](https://i.imgur.com/7N7w4rA.jpg)
+
+When the process completes you will see this screen:
+
+![](https://i.imgur.com/k0xX34r.jpg)
 
 =================================
-
-starting the server
 
 stopping the server
 
