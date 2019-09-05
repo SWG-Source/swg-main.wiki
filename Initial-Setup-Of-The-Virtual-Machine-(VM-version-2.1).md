@@ -55,6 +55,8 @@ Click the folder icon to open up the menu where you can navigate to where you do
 
 ![](https://i.imgur.com/GHQSkbb.jpg)
 
+Click Next and you will be presented with a screen where you can specify what resources are allocated to the VM. This is where the CPU and RAM info we gathered earlier will come into play.
+
 ![](https://i.imgur.com/FuO9uFB.jpg)
 
 ![](https://i.imgur.com/C0cB6Aa.jpg)
