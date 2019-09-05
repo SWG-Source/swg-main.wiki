@@ -90,7 +90,13 @@ This next one is critical to get right. Click Network and then **Adapter 1**:
 
 ![](https://i.imgur.com/o296aR0.jpg)
 
+The important settings in here are "Attached To" and "Name". 
 
+Having "Attached To" set to use the network card your PC uses to get to the internet is what allows the VM to piggyback on that internet connection in order to access the software repositories and download the components of the SWG Server. 
+
+The "Name" field is where you identify the specific network card that your PC is using to access the internet, not the VM, the actual physical network card in your PC that is connected to your router.
+
+There is one more useful piece of information in this screen that we can use for something advanced later on. 
 
 
 =================================
