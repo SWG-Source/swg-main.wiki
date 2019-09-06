@@ -5,7 +5,7 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 * [Building SWG with ANT](Building-SWG-with-ANT)
 * Placeholder - How To Update The Server
 * Placeholder - How To Update The Client
-* Placeholder - How To Enable / Disable Ground & Space Zones
+* [How To Enable / Disable Ground & Space Zones](https://github.com/SWG-Source/swg-main/wiki/How-To-Enable-Or-Disable-Ground-&-Space-Zones)
 * [Restricting God Mode To Specific Accounts](https://github.com/SWG-Source/swg-main/wiki/Enabling-Admin---God-Mode-Restriction---Limit-Admin-Commands-To-Specific-Accounts)
 * Placeholder - Enabling Auth To Make Accounts Require Passwords For Login
 * Placeholder - Enabling External Access To Your Server
