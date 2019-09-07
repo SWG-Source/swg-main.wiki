@@ -8,7 +8,7 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 * [How To Enable / Disable Ground & Space Zones](https://github.com/SWG-Source/swg-main/wiki/How-To-Enable-Or-Disable-Ground-&-Space-Zones)
 * [Restricting God Mode To Specific Accounts](https://github.com/SWG-Source/swg-main/wiki/Enabling-Admin---God-Mode-Restriction---Limit-Admin-Commands-To-Specific-Accounts)
 * [Enabling Auth To Make Accounts Require Passwords For Login](https://github.com/SWG-Source/swg-main/wiki/Enabling-Auth-To-Make-Accounts-Require-Passwords-For-Login)
-* Placeholder - Enabling External Access To Your Server
+* [Enabling External Access To Your Server](https://github.com/SWG-Source/swg-main/wiki/Enabling-External-Access-To-Your-Server)
 * [Transferring Your Database To A New Server](https://github.com/SWG-Source/swg-main/wiki/Transferring-Your-Database-To-A-New-Server-%5Bversion-1.0%5D)
 ## StellaBellum Original Documentation
 * [Adding NPCs](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-Adding-NPCs)
