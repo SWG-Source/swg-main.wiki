@@ -94,15 +94,21 @@ This is setup exactly like the last rule but using 44463 rather than 44453.
 
 All things being equal, at this point you should be able to have external SWG clients connect to your VM, register accounts, login to the server and play the game. 
 
+# Troubleshooting
+Due to the nature of what is being done here, there is a level of complexity that comes along with that. You are attempting to have someone on the internet use an SWG client to connect to your router and then have the router allow that connection to your Host PC which in turn must allow the connection to the VM so that the SWG Connection Server can decide if that person has an account or needs to register one before getting access to the SWG Game. 
 
-===================
+That whole process just went through three firewalls on your equipment and potentially a fourth one on the remote PC making the connection. The overview looks something like this: 
 
-trpubleshooting  Allow access for the public IP of the external client in your firewall (if required)
+![](https://i.imgur.com/SwtPhzP.jpg)
 
-router firewall
-host pc firewall
-vm firewall
+Let's consider each of those firewalls in sequence. The **Router Firewall** is controlled by your router software and can be configured to allow connections to PCs on your internal network, this is also where you would set up the port forwarding rules described in the last portion of this guide. If you think the router firewall is blocking connections to your internal PCs then try to set up a port forwarding rule for a web server from the router to an internal PC and then see if that web site can be accessed by someone remotely. That will at least show you that external connections are able to get inside your local network.
 
-loopback on router
+The **Personal Firewall Software** is where things can get very awkward. When I set up my own external access I was able to remotely connect to the auth web site within the VM but not to the SWG game itself. It turned out that my Host PC's firewall (SEP / Symantec Endpoint Protection) would allow preset port forwarding rules such as web / HTTP traffic but not anything custom such as the 4453 & 44463 ports for SWG unless I made an explicit rule in the software which specified the external IP of the remote PC trying to connect. In that scenario traffic from that remote PC would reach the router and show the external IP it was arriving from, the router would then allow that traffic to get to the specific internal PC at which point the personal firewall would check for a rule in it's configuration to decide whether to let the traffic get to the VM or not. I was able to troubleshoot that issue by creating a temporary rule that exposed my PC to all traffic on all protocols from all hosts (essentially an ALLOW ALL rule) and once that allowed the remote SWG client to connect, I tightened up that rule to just allow traffic from the specific external IP of the remote PC. How you do this, if needed, will be specific to whatever firewall software you are using on your Host PC that runs the VM.
 
-ddns
+The **VM Firewall** is not configured to block anything and should therefore not be a factor causing connection issues for you. 
+
+If you are unsure that the port forwarding rules on your router are working as intended then your router may have an option to specify a DMZ. This bascially means "expose this internal IP address to all traffic from the internet". You could use that option to see if the remote PC can then connect to SWG and then if successful revisit your port forwarding rules to figure out why they are not working.
+
+Should you notice that external clients can connect to your SWG Server but internal clients cannot then you have a couple of things you can try. Firstly see if the internal SWG client is using the internal VM IP in the login.cfg file. Secondly you could try to use the public IP of your router in that file and try to connect. There is a feature in some routers referred to as "loopback" which allows internal clients to exit the local network via the router and then return to the local network to connect to a server using the external address. Some routers just can't do this though. A workaround can be done though, if you have a personal VPN service (PIA, NordVPN etc) then you can use that on the PC running your SWG client to mimic it being a remote PC. You can then use the public IP in the login.cfg file to connect to the SWG Server.
+
+One potentially annoying aspect of how external access is configured is that your public IP might change over time. In my case it will change every 24 hours or so. That means having to change the cluster_list table value, restart the SWG server and then provide the new public IP to anyone connecting remotely. There is a may to make this more convenient and avoid having to change anything. You can set up DDNS on your Host PC using something like https://www.noip.com which is a free service but will nag you once a month to buy a subscription. You can configure it to sit on your Host PC and monitor the public IP of your router and send that IP address to the no-ip servers where you can assign a valid internet URL to it such as swg-server.ddns.net and then use that DDNS value in the cluster_list table and in the login.cfg files of the remote SWG clients. If your public IP changes, the no-ip software on your Host PC will see that and update the no-ip server which will then update the DNS records on the internet of your domains' new IP. This means never having to worry about updating public IP values once the no-ip client is operational on your Host PC.
