@@ -4,7 +4,7 @@ To keep the variables limited I'm going to assume that you are starting with a f
 
 * Log onto your server and create two accounts, for this guide I'm using "swg" and "swg2".
 * Add characters to both accounts.
-* For each character run /setgod and then /script attach test.qatool <OID>
+* For each character run /setgod and then /script attach test.qatool < OID >  (replace the OID with the object ID which is the string of numbers above your character in game)
 * Test each character by entering god mode and running /setspeed 5 and then see if they can run very fast
 * Within the VM create a new admin table, copy an existing one from here: /home/swg/swg-main/dsrc/sku.0/sys.server/compiled/game/datatables/admin/
 * I named my new file swgsource_admin.tab
