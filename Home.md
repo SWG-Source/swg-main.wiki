@@ -3,7 +3,7 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 ## How to Build & Configure The Server
 * [Initial Setup Of The Virtual Machine](https://github.com/SWG-Source/swg-main/wiki/Initial-Setup-Of-The-Virtual-Machine-VM-version-2.1) 
 * [Building SWG with ANT](Building-SWG-with-ANT)
-* Placeholder - How To Update The Server
+* [How To Update The Server](https://github.com/SWG-Source/swg-main/wiki/How-To-Update-The-Server)
 * Placeholder - How To Update The Client
 * [How To Enable / Disable Ground & Space Zones](https://github.com/SWG-Source/swg-main/wiki/How-To-Enable-Or-Disable-Ground-&-Space-Zones)
 * [Restricting God Mode To Specific Accounts](https://github.com/SWG-Source/swg-main/wiki/Enabling-Admin---God-Mode-Restriction---Limit-Admin-Commands-To-Specific-Accounts)
