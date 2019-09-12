@@ -45,3 +45,5 @@ Here are the many targets and what they do:
 * `drop_database` - Will absolutely remove any data you have in the game and set you to a starting point to create a new database - You will get a confirmation message when doing this, but yea, don't do it unless you really want to start fresh.  Very handy if you do though.
 * `start` - Starts the SWG application.
 * `stop` - Completely hard stops the SWG application (not recommended if you're running a usable server).
+
+* `update_swg` - downloads any new files from the swgsource repositories and then compiles those changes. This how you can update your server with the latest code available.
