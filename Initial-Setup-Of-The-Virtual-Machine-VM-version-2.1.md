@@ -138,7 +138,7 @@ The first step here is to locate the applet where we can configure the virtual n
 
 ![](https://i.imgur.com/fDgIqqJ.jpg)
 
-That will bring you to this screen where you can select "Wired Connection 3" and then click the gear icon.
+That will bring you to this screen where you can select "Wired Connection 3" and then click the gear icon. If you don't have that connection then choose the one which the screen indicates has been used most recently.
 
 ![](https://i.imgur.com/4op2u7H.jpg)
 
@@ -269,11 +269,9 @@ You will then see this progress bar:
 You now have a backup of the VM as it currently stands i.e. with full connectivity but no work done on the SWG server yet.
 
 # Building The SWG Server
-Now it's time to start compiling the SWG server itself. This process is completely automated so once you see that it is active you are looking at about 60 mins where you have nothing to do but watch progress on the screen. At some points it will look like nothing is happening (e.g. compile_tpf) but wait it out and you will see more updates on the screen before too long. Upon completion the terminal window will close, returning you to the desktop. 
+Now it's time to start compiling the SWG server itself. On the desktop you will find an icon titled "Run This Then ./install.sh" so double click that and it will create a swap file for your VM. At that point run the "./install.sh" script to initiate the build process. Once you see that it is active you are looking at about 60 mins where you have nothing to do but watch progress on the screen. At some points it will look like nothing is happening (e.g. compile_tpf) but wait it out and you will see more updates on the screen before too long. Upon completion the terminal window will close, returning you to the desktop. 
 
-To get things up and running you need to run the SWG INSTALL SCRIPT RUN ONCE script from the desktop icon:
-
-![](https://i.imgur.com/PyExKtk.jpg)
+![](https://i.imgur.com/zBQ1J1c.jpg)
 
 The following sequence of screenshots show the process unfolding at various intervals:
 
