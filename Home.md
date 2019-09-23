@@ -5,20 +5,20 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 * [Building SWG with ANT](Building-SWG-with-ANT)
 * [How To Update The Server](https://github.com/SWG-Source/swg-main/wiki/How-To-Update-The-Server)
 * [How To Update The Client](https://github.com/SWG-Source/swg-main/wiki/How-To-Update-The-Client)
-* [How To Enable / Disable Ground & Space Zones](https://github.com/SWG-Source/swg-main/wiki/How-To-Enable-Or-Disable-Ground-&-Space-Zones)
+* [How To Enable / Disable Ground & Space Zones](https://github.com/SWG-Source/swg-main/wiki/How-To-Enable-Or-Disable-Ground-and-Space-Zones)
 * [Restricting God Mode To Specific Accounts](https://github.com/SWG-Source/swg-main/wiki/Enabling-Admin---God-Mode-Restriction---Limit-Admin-Commands-To-Specific-Accounts)
 * [Enabling Auth To Make Accounts Require Passwords For Login](https://github.com/SWG-Source/swg-main/wiki/Enabling-Auth-To-Make-Accounts-Require-Passwords-For-Login)
 * [Enabling External Access To Your Server](https://github.com/SWG-Source/swg-main/wiki/Enabling-External-Access-To-Your-Server)
 * [Transferring Your Database To A New Server](https://github.com/SWG-Source/swg-main/wiki/Transferring-Your-Database-To-A-New-Server-%5Bversion-1.0%5D)
 
 ## In-Game Guides
-* [Configuring God Mode & Some Useful Commands](https://github.com/SWG-Source/swg-main/wiki/God-mode,-useful-admin-commands-&-item-acquisition)
+* [Configuring God Mode & Some Useful Commands](https://github.com/SWG-Source/swg-main/wiki/God-mode-commands-and-item-acquisition)
 
 ## StellaBellum Original Documentation Archive
 * [Adding NPCs](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-Adding-NPCs)
 * [Allowing outside players](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-Allowing-External-Game-Server-Access)
 * [Commands And Notes](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-Random-Commands-and-Other-Notes)
-* [SQL : Can't create more toons?](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-Increasing-the-Cluster's-Maximum-Character-Amount)
+* [SQL : Can't create more toons?](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-Increasing-the-Clusters-Maximum-Character-Amount)
 * [Datatable Coordinates Explained](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-Datatable-Coordinates)
 * [Server Data Files](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-Development-VM-Setup)
 * [SOE Dev Info](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-SOE-Developer-Info)
