@@ -19,6 +19,7 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 * [Admin Commands](https://github.com/SWG-Source/swg-main/wiki/Admin-Commands)
 * [Adding New Objects To The SWG Server](https://github.com/SWG-Source/swg-main/wiki/Adding-New-Objects-To-The-SWG-Server)
 * [How To Place Static Items](https://github.com/SWG-Source/swg-main/wiki/How-To-Place-Static-Items)
+* [Unclaimable Vet Rewards](https://github.com/SWG-Source/swg-main/wiki/Unclaimable-Vet-Rewards)
 
 
 ## StellaBellum Documentation [Archive]
