@@ -28,6 +28,7 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 * [How To Increase The Ram Quota For The SWG Client](https://github.com/SWG-Source/swg-main/wiki/How-To-Increase-The-Ram-Quota-For-The-SWG-Client)
 * [How To Restore Basic Objects](https://github.com/SWG-Source/swg-main/wiki/How-To-Restore-Basic-Objects)
 * [How To Restore TPFs Using The Base Object Method](https://github.com/SWG-Source/swg-main/wiki/How-To-Restore-TPFs-Using-The-Base-Object-Method)
+* [How To Run Station Chat](https://github.com/SWG-Source/swg-main/wiki/How-To-Run-Station-Chat)
 
 
 ## StellaBellum Documentation [Archive]
