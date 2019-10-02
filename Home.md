@@ -14,6 +14,11 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 ## In-Game Guides
 * [Configuring God Mode & Some Useful Commands](https://github.com/SWG-Source/swg-main/wiki/God-mode-commands-and-item-acquisition)
 
+
+## SWGSource.com Documentation Archive
+* [Admin Commands](https://github.com/SWG-Source/swg-main/wiki/Admin-Commands)
+
+
 ## StellaBellum Original Documentation Archive
 * [Adding NPCs](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-Adding-NPCs)
 * [Allowing outside players](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-Allowing-External-Game-Server-Access)
