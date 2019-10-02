@@ -1,17 +1,4 @@
-![](https://i.imgur.com/sKgwy8f.jpg)
-![](https://i.imgur.com/sz51wCn.jpg)
-![](https://i.imgur.com/YGpyXfz.jpg)
-![](https://i.imgur.com/UNxj6GK.jpg)
-![](https://i.imgur.com/LaRZ2j2.jpg)
-![](https://i.imgur.com/b8YPqdF.jpg)
-![](https://i.imgur.com/d60hViP.jpg)
-![](https://i.imgur.com/R8l1TRv.jpg)
-![](https://i.imgur.com/F8RMOvy.jpg)
-![](https://i.imgur.com/nTAiaxN.jpg)
-![](https://i.imgur.com/YyEM5Gw.jpg)
-![](https://i.imgur.com/tEp2vlb.jpg)
-![](https://i.imgur.com/G9bBlWz.jpg)
-![](https://i.imgur.com/ufHWfDF.jpg)
+
 
 ===============================================================
 **Original discussion thread text for search result purposes:**
