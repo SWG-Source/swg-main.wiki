@@ -27,6 +27,7 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 * [How To Create New Oracle Database For Erusman VMs](https://github.com/SWG-Source/swg-main/wiki/How-To-Create-New-Oracle-Database-For-Erusman-VMs)
 * [How To Increase The Ram Quota For The SWG Client](https://github.com/SWG-Source/swg-main/wiki/How-To-Increase-The-Ram-Quota-For-The-SWG-Client)
 * [How To Restore Basic Objects](https://github.com/SWG-Source/swg-main/wiki/How-To-Restore-Basic-Objects)
+* [How To Restore TPFs Using The Base Object Method](https://github.com/SWG-Source/swg-main/wiki/How-To-Restore-TPFs-Using-The-Base-Object-Method)
 
 
 ## StellaBellum Documentation [Archive]
