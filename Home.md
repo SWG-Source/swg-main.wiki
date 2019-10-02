@@ -24,6 +24,7 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 * [Unclaimable Vet Rewards](https://github.com/SWG-Source/swg-main/wiki/Unclaimable-Vet-Rewards)
 * [How To Add New Housing](https://github.com/SWG-Source/swg-main/wiki/How-To-Add-New-Housing)
 * [How To Add New In Game Commands](https://github.com/SWG-Source/swg-main/wiki/How-To-Add-New-In-Game-Commands)
+* [How To Create New Oracle Database For Erusman VMs](https://github.com/SWG-Source/swg-main/wiki/How-To-Create-New-Oracle-Database-For-Erusman-VMs)
 
 
 ## StellaBellum Documentation [Archive]
