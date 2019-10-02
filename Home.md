@@ -25,6 +25,7 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 * [How To Add New Housing](https://github.com/SWG-Source/swg-main/wiki/How-To-Add-New-Housing)
 * [How To Add New In Game Commands](https://github.com/SWG-Source/swg-main/wiki/How-To-Add-New-In-Game-Commands)
 * [How To Create New Oracle Database For Erusman VMs](https://github.com/SWG-Source/swg-main/wiki/How-To-Create-New-Oracle-Database-For-Erusman-VMs)
+* [How To Increase The Ram Quota For The SWG Client](https://github.com/SWG-Source/swg-main/wiki/How-To-Increase-The-Ram-Quota-For-The-SWG-Client)
 
 
 ## StellaBellum Documentation [Archive]
