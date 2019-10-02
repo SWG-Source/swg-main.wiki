@@ -52,9 +52,13 @@
 ![](https://i.imgur.com/jX6Pv8S.jpg)
 
 Files:
+
 [Scripts.rar](https://drive.google.com/open?id=1g_rW6DZvKFbm184CCLnFoAjRWOhdNDyF)
+
 [SWG Poster String Files.rar](https://drive.google.com/open?id=1VrOIS6YzuIipx1xZqbP-ixAkePBxgCb5)
+
 [SWG Posters.rar](https://drive.google.com/open?id=1-QetT5hjYjgiiBuKMS6ypDzy5yUBRxt5)
+
 ===============================================================
 Original discussion thread text for search result purposes:
 
