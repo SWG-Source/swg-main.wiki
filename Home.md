@@ -15,6 +15,8 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 * [Configuring God Mode & Some Useful Commands](https://github.com/SWG-Source/swg-main/wiki/God-mode-commands-and-item-acquisition)
 
 
+***
+
 ## SWGSource.com Documentation [Archive]
 * [Admin Commands](https://github.com/SWG-Source/swg-main/wiki/Admin-Commands)
 * [Adding New Objects To The SWG Server](https://github.com/SWG-Source/swg-main/wiki/Adding-New-Objects-To-The-SWG-Server)
