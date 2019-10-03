@@ -1,7 +1,7 @@
 Planetary Map Grid System
 ![](https://i.imgur.com/HBKVzVH.jpg)
 
- [SWG-Planetary_Grid_System.pdf](https://drive.google.com/open?id=1Hgm41Pu1b3ObfTUNasG66g2R5ozmGIZb)https://drive.google.com/open?id=1Hgm41Pu1b3ObfTUNasG66g2R5ozmGIZb
+[SWG-Planetary_Grid_System.pdf](https://drive.google.com/open?id=1Hgm41Pu1b3ObfTUNasG66g2R5ozmGIZb) 
 
 Grid Origins
 1-1: -8196, -8196
