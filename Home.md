@@ -40,6 +40,7 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 * [StellaBellum Developer VM](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-Developer-VM)
 * [Server Lifetime Management](https://github.com/SWG-Source/swg-main/wiki/Server-Lifetime-Management)
 * [SWG EMU Admin Commands](https://github.com/SWG-Source/swg-main/wiki/SWG-EMU-Admin-Commands)
+* [Resource Definitions Spreadsheet](https://github.com/SWG-Source/swg-main/wiki/Resource-Definitions-Spreadsheet)
 
 
 ## StellaBellum Documentation [Archive]
