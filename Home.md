@@ -14,6 +14,7 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 ## In-Game Guides
 * [Configuring God Mode & Some Useful Commands](https://github.com/SWG-Source/swg-main/wiki/God-mode-commands-and-item-acquisition)
 * [SIE Sytners IFF Editor](https://github.com/SWG-Source/swg-main/wiki/SIE-Sytners-IFF-Editor)
+* [Using The Object Spawn Command](https://github.com/SWG-Source/swg-main/wiki/Using-The-Object-Spawn-Command)
 
 
 ***
