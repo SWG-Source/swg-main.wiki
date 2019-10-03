@@ -34,6 +34,7 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 * [Missing Game Updates](https://github.com/SWG-Source/swg-main/wiki/Missing-Game-Updates)
 * [Datatable Coordinates Explained](https://github.com/SWG-Source/swg-main/wiki/Datatable-Coordinates-Explained)
 * [Adding NPCs](https://github.com/SWG-Source/swg-main/wiki/Adding-NPCs)
+* [StellaBellum NGE Server Administration Guide](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-NGE-Server-Administration-Guide)
 * [Create Items And Add Them As Loot](https://github.com/SWG-Source/swg-main/wiki/Create-Items-And-Add-Them-As-Loot)
 * [Planetary Map Grid System](https://github.com/SWG-Source/swg-main/wiki/Planetary-Map-Grid-System)
 
