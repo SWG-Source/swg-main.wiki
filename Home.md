@@ -35,6 +35,7 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 * [Datatable Coordinates Explained](https://github.com/SWG-Source/swg-main/wiki/Datatable-Coordinates-Explained)
 * [Adding NPCs](https://github.com/SWG-Source/swg-main/wiki/Adding-NPCs)
 * [Create Items And Add Them As Loot](https://github.com/SWG-Source/swg-main/wiki/Create-Items-And-Add-Them-As-Loot)
+* [Planetary Map Grid System](https://github.com/SWG-Source/swg-main/wiki/Planetary-Map-Grid-System)
 
 
 ## StellaBellum Documentation [Archive]
