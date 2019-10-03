@@ -42,6 +42,7 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 * [Server Lifetime Management](https://github.com/SWG-Source/swg-main/wiki/Server-Lifetime-Management)
 * [SWG EMU Admin Commands](https://github.com/SWG-Source/swg-main/wiki/SWG-EMU-Admin-Commands)
 * [Resource Definitions Spreadsheet](https://github.com/SWG-Source/swg-main/wiki/Resource-Definitions-Spreadsheet)
+* [Comparison Of Current Expertise vs Final Day Expertise](https://github.com/SWG-Source/swg-main/wiki/Comparison-Of-Current-Expertise-vs-Final-Day-Expertise)
 
 
 ## StellaBellum Documentation [Archive]
