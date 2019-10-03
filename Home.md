@@ -32,6 +32,7 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 * [Increase Your Expertise Points](https://github.com/SWG-Source/swg-main/wiki/Increase-Your-Expertise-Points)
 * [Identify Missing Files](https://github.com/SWG-Source/swg-main/wiki/Identify-Missing-Files)
 * [Missing Game Updates](https://github.com/SWG-Source/swg-main/wiki/Missing-Game-Updates)
+* [Datatable Coordinates Explained](https://github.com/SWG-Source/swg-main/wiki/Datatable-Coordinates-Explained)
 
 
 ## StellaBellum Documentation [Archive]
