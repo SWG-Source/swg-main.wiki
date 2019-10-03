@@ -37,6 +37,7 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 * [StellaBellum NGE Server Administration Guide](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-NGE-Server-Administration-Guide)
 * [Create Items And Add Them As Loot](https://github.com/SWG-Source/swg-main/wiki/Create-Items-And-Add-Them-As-Loot)
 * [Planetary Map Grid System](https://github.com/SWG-Source/swg-main/wiki/Planetary-Map-Grid-System)
+* [StellaBellum Developer VM](https://github.com/SWG-Source/swg-main/wiki/StellaBellum-Developer-VM)
 * [Server Lifetime Management](https://github.com/SWG-Source/swg-main/wiki/Server-Lifetime-Management)
 
 
