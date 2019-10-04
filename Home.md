@@ -45,6 +45,7 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 * [SWG EMU Admin Commands](https://github.com/SWG-Source/swg-main/wiki/SWG-EMU-Admin-Commands)
 * [Resource Definitions Spreadsheet](https://github.com/SWG-Source/swg-main/wiki/Resource-Definitions-Spreadsheet)
 * [Comparison Of Current Expertise vs Final Day Expertise](https://github.com/SWG-Source/swg-main/wiki/Comparison-Of-Current-Expertise-vs-Final-Day-Expertise)
+* [TCG The Trading Card Game Rulebook](https://github.com/SWG-Source/swg-main/wiki/TCG-The-Trading-Card-Game-Rulebook)
 
 
 ## StellaBellum Documentation [Archive]
