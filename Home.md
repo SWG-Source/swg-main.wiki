@@ -1,7 +1,7 @@
 # SWG-Source Wiki Home Page
 This is the home page for the SWG Source Wiki.  Here you will find a collection of documents that help with the creation, execution and maintenance of the SWG Source code.  This Wiki and this repository is meant for learning purposes only and provides a place where you can learn about the SWG Source code and server.
 ## How to Build & Configure The Server
-* [Initial Setup Of The Virtual Machine](https://github.com/SWG-Source/swg-main/wiki/Initial-Setup-Of-The-Virtual-Machine-VM-version-2.1) 
+* [Initial Setup Of The Virtual Machine](https://github.com/SWG-Source/swg-main/wiki/Initial-Setup-Of-The-Virtual-Machine-VM-version-2.2) 
 * [Building SWG with ANT](Building-SWG-with-ANT)
 * [How To Update The Server](https://github.com/SWG-Source/swg-main/wiki/How-To-Update-The-Server)
 * [How To Update The Client](https://github.com/SWG-Source/swg-main/wiki/How-To-Update-The-Client)
