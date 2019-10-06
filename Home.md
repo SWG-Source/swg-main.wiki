@@ -16,6 +16,7 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 * [SIE Sytners IFF Editor](https://github.com/SWG-Source/swg-main/wiki/SIE-Sytners-IFF-Editor)
 * [Using The Object Spawn Command](https://github.com/SWG-Source/swg-main/wiki/Using-The-Object-Spawn-Command)
 * [Spawning Space Ship Equipment And Outfits](https://github.com/SWG-Source/swg-main/wiki/Spawning-Space-Ship-Equipment-And-Outfits)
+* [How To Make Your Own Vendor And Stock It](https://github.com/SWG-Source/swg-main/wiki/How-To-Make-Your-Own-Vendor-And-Stock-It)
 
 
 ***
