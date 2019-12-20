@@ -134,6 +134,8 @@ If you look at the information along the right side of the desktop you will noti
 
 
 # Configuring IP Connectivity Inside The VM
+(NOTE: This section of the guide will need updated. The addressing information in this section is still good, but the configuration should now be done in YaST instead. You can find YaST in your applications menu.)
+
 The first step here is to locate the applet where we can configure the virtual network card within the VM. To do that follow the 3 highlighted steps in this screenshot:
 
 ![](https://i.imgur.com/fDgIqqJ.jpg)
