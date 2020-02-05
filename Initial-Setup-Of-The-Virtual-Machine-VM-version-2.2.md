@@ -134,44 +134,38 @@ If you look at the information along the right side of the desktop you will noti
 
 
 # Configuring IP Connectivity Inside The VM
-(NOTE: This section of the guide will need updated. The addressing information in this section is still good, but the configuration should now be done in YaST instead. You can find YaST in your applications menu.)
+The first step here is to locate the applet where we can configure the virtual network card within the VM. To do that follow the 3 highlighted steps in this screenshot which will get you into the Yast configuration tool:
 
-The first step here is to locate the applet where we can configure the virtual network card within the VM. To do that follow the 3 highlighted steps in this screenshot:
+![](https://i.imgur.com/pOLPBqD.jpg)
 
-![](https://i.imgur.com/fDgIqqJ.jpg)
+You should then see an authentication screen (use swg as the password):
 
-That will bring you to this screen where you can select "Wired Connection 3" and then click the gear icon. If you don't have that connection then choose the one which the screen indicates has been used most recently.
+![](https://i.imgur.com/p8VXiJe.jpg)
 
-![](https://i.imgur.com/4op2u7H.jpg)
+Once you are in Yast, select SYSTEM in the left pane and then NETWORK SETTINGS in the right pane:
 
-Now click on the "IPv4 Settings" tab and click the indicated drop down arrow: 
+![](https://i.imgur.com/f6uOOO6.jpg)
 
-![](https://i.imgur.com/fcEMJaA.jpg)
-![](https://i.imgur.com/zkXksH4.jpg)
+From the OVERVIEW tab select the device named eth0 and then click EDIT:
 
-Choose **Manual** from the options in that menu. The next part is where we are going to put some of that information we gathered earlier to use. Click on the **Add** button and then click in the **Address** field to we can enter some values.
+![](https://i.imgur.com/OjZQmIO.jpg)
 
-![](https://i.imgur.com/oZWrUDr.jpg)
+On the ADDRESS tab select STATICALLY ASSIGNED IP ADDRESS, enter the IP chosen for your VM (example: 192.168.1.100) by entering it into the IP ADDRESS field and then for the SUBNET MASK enter 255.255.255.0 and then click NEXT:
 
-The static IP address that we chose earlier was 192.168.1.100 and so we should put that in the Address field:
+![](https://i.imgur.com/Z22yPBa.png)
 
-![](https://i.imgur.com/bIgT2hE.jpg)
+You may need to choose eth0 again and click EDIT so you can then access HOSTNAME/DNS, you can then enter your router's IP address as Name Server 1 (example: 192.168.1.254) and the primary Google public DNS as Name Server 2 (8.8.8.8) and then open the ROUTING tab:
 
-We have a couple of options for the next field. Inside the VM it is called "Netmask" but we saw that earlier as the Subnet Mask when we checked the settings in the router. You can enter the 255.255.255.0 value in the Netmask field. For extra class credit you could also enter 24 in that field as each 255 in the subnet mask counts as 8 bits and we have three 255s in the subnet mask giving a total of 24 bits. Either method will work.
+![](https://i.imgur.com/5eVcwJ8.jpg)
 
-![](https://i.imgur.com/FWLS6AG.jpg)
+You can now enter your router IP address in the DEFAULT IPv4 GATEWAY field (example: 192.168.1.254) and click OK:
 
-The next value we need is the **Gateway** address. This is telling our virtual network card within the VM what the IP address is for the device that will give it access to the outside world (internet). We know from earlier that the device needed here is the router and we also know that it's address is **192.168.1.254** so enter that here (or whatever that value was for YOUR router).
+![](https://i.imgur.com/TRTdO8t.jpg)
 
-![](https://i.imgur.com/P481WAA.jpg)
+You should then see a screen like this one as Yast applies your new settings:
 
-Our next task is to teach the VM how to resolve names to IP addresses. This is essentially the same as how we deal with our phones these days. Nobody knows anybody's actual phone number, even their own most times. You say to the phone "Hey Shitty, send George a text "I still can't forgive you for replacing Wookiees with Murder Bears in episode 6. How about drinks on Saturday?". The phone takes "George" and checks the address book for a phone number and then sends the message for you. So when we run the server build script inside the VM and it tries to get to Github.com the VM will use the DNS (Domain Naming Service) server addresses to translate that into an IP address. The typical approach I use with the VM is to have two DNS servers....the first one being the router as that knows the devices inside your network and the second one is the primary Google public DNS server which should know the devices on the internet. You enter both addresses with a comma between them and no spaces as in this screenshot:
+![](https://i.imgur.com/aAqvyo3.jpg)
 
-![](https://i.imgur.com/lupVqNr.jpg)
-
-When you try to save your changes you will be prompted for a password (hint: it's swg). Type it in and click **Authenticate**.
-
-![](https://i.imgur.com/XD4WS9T.jpg)
 
 # Updating the HOSTS File
 
