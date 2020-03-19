@@ -55,7 +55,7 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 ## In-Game Guides
 * [Configuring God Mode & Some Useful Commands](https://github.com/SWG-Source/swg-main/wiki/God-mode-commands-and-item-acquisition)
 * [Spawning Space Ship Equipment And Outfits](https://github.com/SWG-Source/swg-main/wiki/Spawning-Space-Ship-Equipment-And-Outfits)
-
+* [Hueable Player Houses](https://github.com/SWG-Source/swg-main/wiki/Hueable-Player-Houses)
 
 
 ***
