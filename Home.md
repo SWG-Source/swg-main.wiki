@@ -16,6 +16,7 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 
 ## Source Code Overview and File Chains
 * [File Structure Overview](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
+* [File Chain for Lightsaber Colour Crystals](https://github.com/SWG-Source/swg-main/wiki/File-Chain-For-Lightsaber-Crystals)
 * [File Chain for Armour Sets](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
 * [File Chain for Decor Objects](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
 * [File Chain for Speeders](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
@@ -59,6 +60,8 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 * [Configuring God Mode & Some Useful Commands](https://github.com/SWG-Source/swg-main/wiki/God-mode-commands-and-item-acquisition)
 * [Spawning Space Ship Equipment And Outfits](https://github.com/SWG-Source/swg-main/wiki/Spawning-Space-Ship-Equipment-And-Outfits)
 * [Hueable Player Houses](https://github.com/SWG-Source/swg-main/wiki/Hueable-Player-Houses)
+* [Lightsaber Colour Crystals Overview And Spawn Commands
+](https://github.com/SWG-Source/swg-main/wiki/Lightsaber-Colour-Crystals-Overview-And-Spawn-Commands)
 
 
 ***
