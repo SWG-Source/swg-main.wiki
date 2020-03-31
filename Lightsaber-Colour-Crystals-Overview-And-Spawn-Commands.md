@@ -35,13 +35,23 @@ item_color_crystal_02_10
 
 item_color_crystal_02_11
 
+item_crystal_allyas_exile_01
+
 item_color_crystal_02_13
 
+item_color_crystal_02_14
+
 item_color_crystal_02_15
+
+item_color_crystal_02_16
 
 item_color_crystal_02_17
 
 item_color_crystal_02_18
+
+item_color_crystal_02_19
+
+item_color_crystal_02_20
 
 item_color_crystal_02_21
 
@@ -55,9 +65,21 @@ item_color_crystal_02_25
 
 item_color_crystal_02_26
 
-item_color_crystal_02_27
+item_crystal_allyas_redemption_01
+
+item_color_crystal_02_28
+
+item_color_crystal_02_29
 
 item_color_crystal_02_30
+
+item_crystal_tyranus_cunning_01
+
+item_crystal_mauls_vengeance_01
+
+item_crystal_quigons_devotion_01
+
+item_crystal_trial_tano_01
 
 item_tow_lava_crystal_06_01
 
@@ -65,25 +87,7 @@ item_outbreak_undead_blackwing_crystal
 
 item_echo_base_permafrost_crystal_06_01
 
-item_color_crystal_02_12
 
-item_color_crystal_02_16
-
-item_crystal_tyranus_cunning_01
-
-item_crystal_allyas_exile_01
-
-item_crystal_allyas_redemption_01
-
-item_color_crystal_02_14
-
-item_color_crystal_02_19
-
-item_color_crystal_02_20
-
-item_color_crystal_02_28
-
-item_color_crystal_02_29
 
 item_power_crystal_04_01
 
