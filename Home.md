@@ -6,6 +6,7 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 * [How To Update The Server](https://github.com/SWG-Source/swg-main/wiki/How-To-Update-The-Server)
 * [How To Update The Client](https://github.com/SWG-Source/swg-main/wiki/How-To-Update-The-Client)
 * [How To Enable / Disable Ground & Space Zones](https://github.com/SWG-Source/swg-main/wiki/How-To-Enable-Or-Disable-Ground-and-Space-Zones)
+* [Configuring The Server Load Manager Inside The VM](https://github.com/SWG-Source/swg-main/wiki/Configuring-The-Server-Load-Manager-Inside-The-VM)
 * [Restricting God Mode To Specific Accounts](https://github.com/SWG-Source/swg-main/wiki/Enabling-Admin---God-Mode-Restriction---Limit-Admin-Commands-To-Specific-Accounts)
 * [Enabling Auth To Make Accounts Require Passwords For Login](https://github.com/SWG-Source/swg-main/wiki/Enabling-Auth-To-Make-Accounts-Require-Passwords-For-Login)
 * [Enabling External Access To Your Server](https://github.com/SWG-Source/swg-main/wiki/Enabling-External-Access-To-Your-Server)
