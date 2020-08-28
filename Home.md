@@ -10,7 +10,7 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 * [Restricting God Mode To Specific Accounts](https://github.com/SWG-Source/swg-main/wiki/Enabling-Admin---God-Mode-Restriction---Limit-Admin-Commands-To-Specific-Accounts)
 * [Enabling Auth To Make Accounts Require Passwords For Login](https://github.com/SWG-Source/swg-main/wiki/Enabling-Auth-To-Make-Accounts-Require-Passwords-For-Login)
 * [Enabling External Access To Your Server](https://github.com/SWG-Source/swg-main/wiki/Enabling-External-Access-To-Your-Server)
-* [Enable Metrics Data For The SWG Server] (https://github.com/SWG-Source/swg-main/wiki/Enable-Metrics-Data-For-The-SWG-Server)
+* [Enabling Metrics Data For The SWG Server](https://github.com/SWG-Source/swg-main/wiki/Enable-Metrics-Data-For-The-SWG-Server)
 * [Transferring Your Database To A New Server](https://github.com/SWG-Source/swg-main/wiki/Transferring-Your-Database-To-A-New-Server-v1.0)
 * [Building or Updating The Asset Customization Manager](https://github.com/SWG-Source/swg-main/wiki/How-To-Rebuild-The-ACM-File)
 * [Asset Customization Manager Tests](https://github.com/SWG-Source/swg-main/wiki/Asset-Customization-Manager-Tests)
