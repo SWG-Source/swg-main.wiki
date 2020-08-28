@@ -14,6 +14,7 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 * [Transferring Your Database To A New Server](https://github.com/SWG-Source/swg-main/wiki/Transferring-Your-Database-To-A-New-Server-v1.0)
 * [Building or Updating The Asset Customization Manager](https://github.com/SWG-Source/swg-main/wiki/How-To-Rebuild-The-ACM-File)
 * [Asset Customization Manager Tests](https://github.com/SWG-Source/swg-main/wiki/Asset-Customization-Manager-Tests)
+* [How To Convert The VM To Work With Hyper-V](https://github.com/SWG-Source/swg-main/wiki/How-To-Convert-The-VM-To-Work-With-Hyper-V)
 
 
 ## Source Code Overview and File Chains
