@@ -67,6 +67,7 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 ](https://github.com/SWG-Source/swg-main/wiki/Lightsaber-Colour-Crystals-Overview-And-Spawn-Commands)
 
 ## Live Server Environment Best Practices
+* [List of Known Vulnerabilities Exploitable by GMs](https://github.com/SWG-Source/swg-main/wiki/List-of-Known-Vulnerabilities-Exploitable-by-GMs)
 * [Preventing GM Abuse of In-Game Currency](https://github.com/SWG-Source/swg-main/wiki/Preventing-GM-Abuse-of-In-Game-Currency)
 
 ***
