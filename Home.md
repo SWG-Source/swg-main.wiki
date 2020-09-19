@@ -65,6 +65,7 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 * [Hueable Player Houses](https://github.com/SWG-Source/swg-main/wiki/Hueable-Player-Houses)
 * [Lightsaber Colour Crystals Overview And Spawn Commands
 ](https://github.com/SWG-Source/swg-main/wiki/Lightsaber-Colour-Crystals-Overview-And-Spawn-Commands)
+* [Using Admin Commands & Tools To Create A Beast Master Super Lab](https://github.com/SWG-Source/swg-main/wiki/Using-Admin-Commands-&-Tools-To-Create-A-Beast-Master-Super-Lab)
 
 ## Live Server Environment Best Practices
 * [List of Known Vulnerabilities Exploitable by GMs](https://github.com/SWG-Source/swg-main/wiki/List-of-Known-Vulnerabilities-Exploitable-by-GMs)
