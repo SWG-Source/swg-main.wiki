@@ -213,7 +213,7 @@ This can be done by editing the files in the dsrc section of the source code but
 
 **/objvar list <OID>**
 
-The results will be output in your chat window. When you see an entry there with <list> after it, that means the entry is part of the hierarachy / path. The entries without <list> after them are the actual stats / skillmods displayed using their internal name. For example, if you run this command on a ship engine and then decide to increase the maximum speed then you would use this command: 
+The results will be output in your chat window. When you see an entry there with "list" after it, that means the entry is part of the hierarachy / path. The entries without <list> after them are the actual stats / skillmods displayed using their internal name. For example, if you run this command on a ship engine and then decide to increase the maximum speed then you would use this command: 
 
 **/objvar set <OID> <mod path> <value>**
 
