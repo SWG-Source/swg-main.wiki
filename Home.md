@@ -30,6 +30,7 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 
 ## Developer Tools
 * [How To Use The SOE SWG Conversation Editor](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
+* [How To Use The SOE SWG God Client](https://github.com/SWG-Source/swg-main/wiki/How-To-Use-The-SOE-SWG-God-Client)
 * [How To Use The SOE Localization Tool](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
 * [How To Use The SOE NPC Editor](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
 * [How To Use The SOE Quest Editor](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
