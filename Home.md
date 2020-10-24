@@ -15,6 +15,7 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 * [Building or Updating The Asset Customization Manager](https://github.com/SWG-Source/swg-main/wiki/How-To-Rebuild-The-ACM-File)
 * [Asset Customization Manager Tests](https://github.com/SWG-Source/swg-main/wiki/Asset-Customization-Manager-Tests)
 * [How To Convert The VM To Work With Hyper-V](https://github.com/SWG-Source/swg-main/wiki/How-To-Convert-The-VM-To-Work-With-Hyper-V)
+* [Windows Environment Setup Guide (Unsupported)](https://github.com/SWG-Source/swg-main/wiki/Windows-Environment-Setup-Guide-(Unsupported))
 
 
 ## Source Code Overview and File Chains
