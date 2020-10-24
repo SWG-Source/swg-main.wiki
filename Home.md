@@ -1,6 +1,6 @@
-# SWG-Source Wiki Home Page
-This is the home page for the SWG Source Wiki.  Here you will find a collection of documents that help with the creation, execution and maintenance of the SWG Source code.  This Wiki and this repository is meant for learning purposes only and provides a place where you can learn about the SWG Source code and server.
-## How to Build & Configure The Server
+### The Wiki is currently undergoing some updates. If you can't find what you're looking for, shoot us a message in [Discord](https://discord.gg/Va8e6n8)! 
+
+![Getting Started](https://imgur.com/fmcWkrm.png)
 * [Initial Setup Of The Virtual Machine](https://github.com/SWG-Source/swg-main/wiki/Initial-Setup-Of-The-Virtual-Machine-VM-version-2.2) 
 * [Building SWG with ANT](Building-SWG-with-ANT)
 * [How To Update The Server](https://github.com/SWG-Source/swg-main/wiki/How-To-Update-The-Server)
@@ -10,56 +10,18 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 * [Restricting God Mode To Specific Accounts](https://github.com/SWG-Source/swg-main/wiki/Enabling-Admin---God-Mode-Restriction---Limit-Admin-Commands-To-Specific-Accounts)
 * [Enabling Auth To Make Accounts Require Passwords For Login](https://github.com/SWG-Source/swg-main/wiki/Enabling-Auth-To-Make-Accounts-Require-Passwords-For-Login)
 * [Enabling External Access To Your Server](https://github.com/SWG-Source/swg-main/wiki/Enabling-External-Access-To-Your-Server)
-* [Enabling Metrics Data For The SWG Server](https://github.com/SWG-Source/swg-main/wiki/Enable-Metrics-Data-For-The-SWG-Server)
-* [Transferring Your Database To A New Server](https://github.com/SWG-Source/swg-main/wiki/Transferring-Your-Database-To-A-New-Server-v1.0)
-* [Building or Updating The Asset Customization Manager](https://github.com/SWG-Source/swg-main/wiki/How-To-Rebuild-The-ACM-File)
-* [Asset Customization Manager Tests](https://github.com/SWG-Source/swg-main/wiki/Asset-Customization-Manager-Tests)
 * [How To Convert The VM To Work With Hyper-V](https://github.com/SWG-Source/swg-main/wiki/How-To-Convert-The-VM-To-Work-With-Hyper-V)
 * [Windows Environment Setup Guide (Unsupported)](https://github.com/SWG-Source/swg-main/wiki/Windows-Environment-Setup-Guide-(Unsupported))
 
-
-## Source Code Overview and File Chains
-* [File Structure Overview](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [File Chain for Lightsaber Colour Crystals](https://github.com/SWG-Source/swg-main/wiki/File-Chain-For-Lightsaber-Crystals)
-* [File Chain for Armour Sets](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [File Chain for Decor Objects](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [File Chain for Speeders](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [File Chain for Ships](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [File Chain for Player Structures](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [File Chain for Creatures and Beastmaster Pets](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [File Chain for Spawn Systems](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-
-## Developer Tools
-* [How To Use The SOE SWG Conversation Editor](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [How To Use The SOE SWG God Client](https://github.com/SWG-Source/swg-main/wiki/How-To-Use-The-SOE-SWG-God-Client)
-* [How To Use The SOE Localization Tool](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [How To Use The SOE NPC Editor](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [How To Use The SOE Quest Editor](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [How To Use The SOE Space Quest Editor](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [How To Use The SOE Draft Schematic Editor](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [How To Use The SOE Terrain Editor](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [How To Use The SOE Terrain Builder](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [How To Use SIE Sytners IFF Editor](https://github.com/SWG-Source/swg-main/wiki/SIE-Sytners-IFF-Editor)
-* [How To Use Total Commander](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [How To Use Ultra Compare](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [How To Use TRE Edit](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-
-## Developer Guides
-* [Using The Object Spawn Command](https://github.com/SWG-Source/swg-main/wiki/Using-The-Object-Spawn-Command)
+![Modding and Content Creation](https://imgur.com/DdYJJ2Y.png)
+* [Building or Updating The Asset Customization Manager](https://github.com/SWG-Source/swg-main/wiki/How-To-Rebuild-The-ACM-File)
+* [Asset Customization Manager Tests](https://github.com/SWG-Source/swg-main/wiki/Asset-Customization-Manager-Tests)
 * [How To Make Your Own Vendor And Stock It](https://github.com/SWG-Source/swg-main/wiki/How-To-Make-Your-Own-Vendor-And-Stock-It)
-* [How To Add A New Schematic](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [How To Add A New Painting](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [How To Add A New Speeder](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [How To Add A New Ship](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [How To Add A New Player Structure](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [How To Add A New Creature](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [How To Add A New Beastmaster Pet](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [How To Add A New Static Spawn](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [How To Add A New Wild Spawn](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [How To Add A New Clothing Item](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [How To Add A New Armour Set](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [How To Add A New Droid Pet](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
-* [How To Add A New Planet](https://github.com/SWG-Source/swg-main/wiki/Under-Construction)
+* [Using The Object Spawn Command](https://github.com/SWG-Source/swg-main/wiki/Using-The-Object-Spawn-Command)
+
+## Tools
+* [How To Use SIE Sytners IFF Editor](https://github.com/SWG-Source/swg-main/wiki/SIE-Sytners-IFF-Editor)
+* [How To Use The SOE SWG God Client](https://github.com/SWG-Source/swg-main/wiki/How-To-Use-The-SOE-SWG-God-Client)
 
 ## In-Game Guides
 * [Configuring God Mode & Some Useful Commands](https://github.com/SWG-Source/swg-main/wiki/God-mode-commands-and-item-acquisition)
@@ -69,7 +31,11 @@ This is the home page for the SWG Source Wiki.  Here you will find a collection 
 ](https://github.com/SWG-Source/swg-main/wiki/Lightsaber-Colour-Crystals-Overview-And-Spawn-Commands)
 * [Using Admin Commands & Tools To Create A Beast Master Super Lab](https://github.com/SWG-Source/swg-main/wiki/Using-Admin-Commands-&-Tools-To-Create-A-Beast-Master-Super-Lab)
 
-## Live Server Environment Best Practices
+![Developer Documentation](https://imgur.com/AtXQhhg.png)
+* [Enabling Metrics Data For The SWG Server](https://github.com/SWG-Source/swg-main/wiki/Enable-Metrics-Data-For-The-SWG-Server)
+* [Transferring Your Database To A New Server](https://github.com/SWG-Source/swg-main/wiki/Transferring-Your-Database-To-A-New-Server-v1.0)
+
+![Live Server Environments](https://imgur.com/31ccsPh.png)
 * [List of Known Vulnerabilities Exploitable by GMs](https://github.com/SWG-Source/swg-main/wiki/List-of-Known-Vulnerabilities-Exploitable-by-GMs)
 * [Preventing GM Abuse of In-Game Currency](https://github.com/SWG-Source/swg-main/wiki/Preventing-GM-Abuse-of-In-Game-Currency)
 
