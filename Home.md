@@ -1,7 +1,7 @@
 ### The Wiki is currently undergoing some updates. If you can't find what you're looking for, shoot us a message in [Discord](https://discord.gg/Va8e6n8)! 
 
 ![Getting Started](https://imgur.com/fmcWkrm.png)
-* [Initial Setup Of The Virtual Machine](https://github.com/SWG-Source/swg-main/wiki/Initial-Setup-Of-The-Virtual-Machine-VM-version-2.2) 
+* [Initial Setup Of The Virtual Machine](https://github.com/SWG-Source/swg-main/wiki/Initial-Setup-Of-The-Virtual-Machine-VM-version-3.0-("Irish")) 
 * [Building SWG with ANT](Building-SWG-with-ANT)
 * [How To Update The Server](https://github.com/SWG-Source/swg-main/wiki/How-To-Update-The-Server)
 * [How To Update The Client](https://github.com/SWG-Source/swg-main/wiki/How-To-Update-The-Client)
