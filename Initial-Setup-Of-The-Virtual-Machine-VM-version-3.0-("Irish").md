@@ -6,7 +6,7 @@ The current version as of this guide being written is 6.0.12
 You will also need the client extensions from the same page, both are highlighted in this screenshot:
 ![](https://i.imgur.com/o79rwOI.png)
 
-The next piece of the puzzle is the virtual machine itself which you can get in a couple of ways. This link is to the current version as of the time of this guide being written (https://drive.google.com/open?id=1egpkSIvFo0jqtGmp11CDpCHYVYZKCwHo). To ensure that you have the latest version you should go into the General channel of the SWG Source [Discord server](https://discord.gg/juBRZU7) and use this command: **!vm**
+The next piece of the puzzle is the virtual machine itself which you can get in a couple of ways. This link is to the current version as of the time of this guide being written (https://drive.google.com/file/d/18e07y-Hry2boaOTy8vROezISGekDluji/view?usp=sharing) [updated November 1, 2020]. To ensure that you have the latest version you should go into the General channel of the SWG Source [Discord server](https://discord.gg/juBRZU7) and use this command: **!vm**
 
 # Pre-configuration Info Gathering
 Our next key task is to collect some information about your network so that you can be ready to supply key values when the VM / server needs them during the setup phase. It is very, very easy to get lost in the weeds with this part of the process as networking can be confusing. The primary cause of that confusion is that you first need to know what information you need but then you have to understand it in the context of YOUR network. I'm going to attempt to alleviate some of that by explaining (over explaining?) each piece of information as you gather it.
