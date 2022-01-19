@@ -18,6 +18,7 @@
 * [Asset Customization Manager Tests](Asset-Customization-Manager-Tests)
 * [How To Make Your Own Vendor And Stock It](How-To-Make-Your-Own-Vendor-And-Stock-It)
 * [Using The Object Spawn Command](Using-The-Object-Spawn-Command)
+* [Adding New Ships to the Game](Adding-New-Ships-to-the-Game)
 
 ## Tools
 * [How To Use SIE Sytners IFF Editor](SIE-Sytners-IFF-Editor)
