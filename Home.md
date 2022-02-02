@@ -19,8 +19,8 @@
 * [How To Make Your Own Vendor And Stock It](How-To-Make-Your-Own-Vendor-And-Stock-It)
 * [Using The Object Spawn Command](Using-The-Object-Spawn-Command)
 * [Adding New Ships to the Game](Adding-New-Ships-to-the-Game)
-* [How to Create a Custom Vendor](How-To:-Creating-a-Custom-Vendor)
-* [How to Create Custom Quests](How-To:-Creating-Quests)
+* [How to Create a Custom Vendor](How-To-Create-a-Custom-Vendor)
+* [How to Create Custom Quests](How-To-Create-Player-Quests)
 
 ## Tools
 * [How To Use SIE Sytners IFF Editor](SIE-Sytners-IFF-Editor)
