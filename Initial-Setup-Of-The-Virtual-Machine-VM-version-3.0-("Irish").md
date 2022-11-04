@@ -326,7 +326,7 @@ Once the progress bar completes you have a backup made that can return you to th
 ![](https://i.imgur.com/i6M80b6.jpg)
 
 # Connecting The Game Client To Your VM / SWG Server
-The first thing you need for this is the game client which you can download by logging onto the SWG Source Discord, going into the #General channel and using the **!client** command to get the link. Once you have the SWG client on your PC open up the main folder and locate the **login.cfg** file.
+The first thing you need for this is the game client which you can download by logging onto the SWG Source Discord and going to the #rules-and-info channel to get the link. Unzip the client and use the UpdateSwgClient.bat script to download everything you need. Once you have the SWG client on your PC open up the main folder and locate the **login.cfg** file.
 
 Open the file in any text editor (notepad / notepad++) depending on your personal preference and then locate the line that starts with _loginServerAddress0=_ and then replace whatever IP address is there with the static IP address of your VM. It should look like this: 
 
