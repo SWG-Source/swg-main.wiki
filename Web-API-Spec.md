@@ -48,7 +48,7 @@ Content-Type: application/json
 
 For the sake of completeness, if `useJsonWebApi` is set to false, The same values are passed as POST variables instead. This only affects the request. You should still form your response as JSON in the same way.
 
-### Admin Levels
+## Admin Levels
 You can have your SWG server fetch a user's admin level from your web application as an alternative to using an admin account datatable. (The admin level is typically a number between 0 and 50 to control how much access a user has to god mode on a server. 0 is none, 50 is everything. The specific capabilities for each admin level is beyond the scope of this document.)
 
 To do this, you need to set the following server configuration. The URL should be set to the appropriate API endpoint for your application.
@@ -78,7 +78,7 @@ Content-Type: application/json
 }
 ```
 
-### Server Metrics
+## Server Metrics
 You can configure your SWG server to periodically send some statistics about your server to your web application. This is useful for indicating whether your server is online and how many players are logged in.
 
 To do this, you'll need to set a few server configuration values. The URL should be the appropriate API endpoint for your application. The interval sets how often the server should send stats.
