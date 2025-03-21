@@ -79,6 +79,8 @@ Content-Type: application/json
 ```
 
 ## Server Metrics
+**NOTE:** The following is a very brief overview. For many more details about using these server metrics, see [this wiki page](https://github.com/SWG-Source/swg-main/wiki/Enable-Metrics-Data-For-The-SWG-Server).
+
 You can configure your SWG server to periodically send some statistics about your server to your web application. This is useful for indicating whether your server is online and how many players are logged in.
 
 To do this, you'll need to set a few server configuration values. The URL should be the appropriate API endpoint for your application. The interval sets how often the server should send stats.
