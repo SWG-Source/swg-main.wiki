@@ -68,13 +68,13 @@ Content-Type: application/x-www-form-urlencoded
 
 user_name=playsswgyodadoes&secretKey=somesuperdupersecretkey
 ```
-You can then get the admin level for this user from your application and send it back as a stringified integer in JSON format like this:
+You can then get the admin level for this user from your application and send it back in JSON format like this:
 ```
 ### Response
 Content-Type: application/json
 
 {
-  "message": "50"
+  "message": 50
 }
 ```
 
