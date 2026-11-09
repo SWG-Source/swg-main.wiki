@@ -22,6 +22,10 @@ However, if you simply want to rebuild the entire application, you can make a ve
 
 The SWG target has a dependency on all other targets that tell Ant, "hey, I have to rebuild all this stuff and populate the database, etc." and makes subsequent calls to all targets that are a dependency for `swg` to call itself complete.
 
+## 32-bit or 64-bit
+
+The server builds as 32-bit by default. To build it as 64-bit, see [Building The 64-bit Server](Building-The-64-bit-Server). Put your own settings, such as `bits`, `compiler` and library paths, in `local.properties` rather than `build.properties`.
+
 Here are the many targets and what they do:
 
 * `swg` - Will rebuild the entire SWG application from start to finish.  This is the one-step does all button.
@@ -43,7 +47,8 @@ Here are the many targets and what they do:
 * `load_templates` - Will make sure all CRC files are built (and their requirements met) and will load them into the database such that the server can use them.
 * `create_database` - Will create a new database (don't use this if you already have a database created).
 * `drop_database` - Will absolutely remove any data you have in the game and set you to a starting point to create a new database - You will get a confirmation message when doing this, but yea, don't do it unless you really want to start fresh.  Very handy if you do though.
-* `update_database` - Will update the version of the database to the current version and make necessary SQL changes in the process.
+* `update_database` - Will update the version of the database to the current version and make necessary SQL changes in the process.  It also records the station id scheme the LoginServer needs (see [Building The 64-bit Server](Building-The-64-bit-Server#the-database-step-every-server)).
+* `label_station_id_scheme` - Records the station id scheme for an existing database if it isn't recorded yet.  `update_database` and `compile` run this for you.
 * `start` - Starts the SWG application.
 * `stop` - Completely hard stops the SWG application (not recommended if you're running a usable server).
 

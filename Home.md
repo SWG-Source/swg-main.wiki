@@ -3,6 +3,7 @@
 ![Getting Started](https://imgur.com/fmcWkrm.png)
 * [Initial Setup Of The Virtual Machine](Initial-Setup-Of-The-Virtual-Machine-VM-version-3.0-("Irish")) 
 * [Building SWG with ANT](Building-SWG-with-ANT)
+* [Building The 64-bit Server](Building-The-64-bit-Server)
 * [How To Update The Server](How-To-Update-The-Server)
 * [How To Update The Client](How-To-Update-The-Client)
 * [How To Enable / Disable Ground & Space Zones](How-To-Enable-Or-Disable-Ground-and-Space-Zones)

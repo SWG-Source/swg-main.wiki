@@ -8,6 +8,7 @@ This is intended to be the "as easy as possible" solutions. Assuming that your S
 ![](https://i.imgur.com/MevDBpg.jpg)
 * To download the latest updates and compile any changes run this command: **ant update_swg**
 ![](https://i.imgur.com/R7J7xfk.jpg)
+* Run this command: **ant update_database** (this applies any new database updates; after the 64-bit update the LoginServer won't start until it has run. See [Building The 64-bit Server](Building-The-64-bit-Server#the-database-step-every-server))
 * Once completed, launch the server as per normal
 
 # Granular Method
