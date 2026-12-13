@@ -1,0 +1,27 @@
+← [Game Update 17 (2010) and its hotfixes](Game-Update-17)
+
+# Requirements: Beast Master
+
+Subsystem `beast_master`: new mounts, loyalty and supplement changes, pet mission experience and new tameable creatures.
+
+Columns: **live behaviour** is the own-words paraphrase of the SOE note line (see the patch-notes pages for line numbers and Wayback links). **rank** is the evidence grade, the gameplay impact score (1-5) and whether the line is testable; see [Ranking and status definitions](Game-Update-17-Ranking-and-Status-Definitions). **SWG-Source master** is the status on SWG-Source dsrc `master` @ `3ed6a44e8` (engine: src `master` @ `cb441fb1`) with file:line evidence; paths are relative to the dsrc root unless they start with `src`. "origin/3.1 only" means the change exists on the `3.1` branch but not on `master`. **qa-testing** lists the matching SWG-Source/qa-testing issue (and the dsrc issue it was transferred to, if any).
+
+SWG-Source master here: PRESENT 1, PARTIAL 8, ABSENT 0, UNKNOWN 1, N/A 2 (of 12 rows).
+
+## `beast_master` (12 rows)
+
+| id | update / date | type | live behaviour | rank | superseded by | SWG-Source master | qa-testing |
+|---|---|---|---|---|---|---|---|
+| GU-17.0-022 | 17.0 / 2010-06-24 | mechanic | Many Vir Vir are reclassified as Vir Vur, and Whisper Birds and Reptillian Fliers can now be trained as mounts. | A; impact 2; testable | - | **PARTIAL**: sku.0/sys.server/compiled/game/datatables/beast/beasts.tab:91,143 add reptilian_flier_mount/whisper_bird_mount (8c5ac72b4, 2018 community); Vir Vir to Vur reclassification not verified | [qa#377](https://github.com/SWG-Source/qa-testing/issues/377) (open) |
+| GU-17.6-040 | 17.6 / 2010-09-02 | balance | Loyalty needed to reach BFF is cut by about 50%. | A; impact 3; testable | - | **PRESENT**: sku.0/sys.server/compiled/game/script/library/beast_lib.java:183-185 125001/250000 (8f34a1c3e; community change that halves every threshold) | [qa#288](https://github.com/SWG-Source/qa-testing/issues/288) → [dsrc#283](https://github.com/SWG-Source/dsrc/issues/283) (closed) |
+| GU-17.6-041 | 17.6 / 2010-09-02 | balance | Beast Dietary Supplements also boost pet loyalty gain by roughly the amount they boost experience gain. | A; impact 2; testable | - | **PARTIAL**: beast_lib.java:1100-1101 (ddb9fad13) multiplies loyalty by the percent (judged defective on review) | [qa#287](https://github.com/SWG-Source/qa-testing/issues/287) → [dsrc#282](https://github.com/SWG-Source/dsrc/issues/282) (closed) |
+| GU-17.6-042 | 17.6 / 2010-09-02 | balance | A destroy mission that yields a COMPNOR experience bonus now also hands the pet half (50%) of the experience required for the pet's level. | A; impact 3; testable | GU-17.7-003 (extends_scope, medium) | **PARTIAL**: sku.0/sys.server/compiled/game/script/systems/missions/base/mission_base.java:161 + 4e31f6023 (community value 50%) | [qa#286](https://github.com/SWG-Source/qa-testing/issues/286) → [dsrc#284](https://github.com/SWG-Source/dsrc/issues/284) (closed) |
+| GU-17.6-043 | 17.6 / 2010-09-02 | balance | Active players get a growing beast XP per kill bonus as the pet levels up. | A; impact 3; testable | - | **PARTIAL**: 8025be775 / 2bfd64f49 community beast XP modifier; value not verified | [qa#285](https://github.com/SWG-Source/qa-testing/issues/285) (open) |
+| GU-17.7-002 | 17.7 / 2010-09-09 | ui_text | Beast Dietary Supplements describe their target beasts more accurately. | A; impact 1; testable | GU-17.8-007 (modifies_value, medium) | **N/A**: client strings | [qa#283](https://github.com/SWG-Source/qa-testing/issues/283) (open) |
+| GU-17.7-003 | 17.7 / 2010-09-09 | bugfix | COMPNOR mission bonuses benefit pets whatever their master's class. | A; impact 2; testable | GU-17.8-009 (refix, medium) | **PARTIAL**: mission_base.java:161 applies regardless of class (community; not verified against notes) | [qa#282](https://github.com/SWG-Source/qa-testing/issues/282) (open) |
+| GU-17.7-006 | 17.7 / 2010-09-09 | bugfix | Pets reaching BFF now have their loyalty level updated. | A; impact 2; testable | - | **PARTIAL**: 8f34a1c3e changes BFF thresholds; level update not verified | [qa#281](https://github.com/SWG-Source/qa-testing/issues/281) (open) |
+| GU-17.7-007 | 17.7 / 2010-09-09 | bugfix | Loyalty progress displays correctly as a value between 0 and 100%. | A; impact 1; testable | - | **UNKNOWN**: beast.java:135-139 same shape; not verified | [qa#280](https://github.com/SWG-Source/qa-testing/issues/280) (open) |
+| GU-17.8-007 | 17.8 / 2010-09-23 | ui_text | Beast Dietary Supplements listings are updated to show which supplement suits which beast. | A; impact 1; testable | GU-19.5-057 (modifies_value, low) | **N/A**: client strings | [qa#271](https://github.com/SWG-Source/qa-testing/issues/271) (open) |
+| GU-17.8-008 | 17.8 / 2010-09-23 | mechanic | Wing-clipped Hawk Bats, Nexus, and Reeks can now be colored with Beast Dye. | A; impact 1; testable | - | **PARTIAL**: sku.0/sys.server/compiled/game/datatables/beast/beasts.tab:154-156 (d9d2c7d72, 2018) adds nexu/reek/hawk bat; dye colouring not verified | [qa#270](https://github.com/SWG-Source/qa-testing/issues/270) (open) |
+| GU-17.8-009 | 17.8 / 2010-09-23 | bugfix | COMPNOR mission bonuses benefit pets whatever their master's class. | A; impact 2; testable | - | **PARTIAL**: mission_base.java:161 applies regardless of class (community; not verified against notes) | [qa#269](https://github.com/SWG-Source/qa-testing/issues/269) (open) |
+

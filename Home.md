@@ -36,6 +36,7 @@
 * [Using Admin Commands & Tools To Create A Beast Master Super Lab](Using-Admin-Commands-&-Tools-To-Create-A-Beast-Master-Super-Lab)
 
 ![Developer Documentation](https://imgur.com/AtXQhhg.png)
+* [December 2011 Parity Research: how live worked in GU16 to GU23, and how SWG-Source compares](December-2011-Parity-Research)
 * [Enabling Metrics Data For The SWG Server](Enable-Metrics-Data-For-The-SWG-Server)
 * [Transferring Your Database To A New Server](Transferring-Your-Database-To-A-New-Server-v1.0)
 
